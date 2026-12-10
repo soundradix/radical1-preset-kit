@@ -1,0 +1,4207 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "definitions": {
+        "Aggregation": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Aggregation::Max"
+                        },
+                        "tag": {
+                            "const": "Aggregation::Max"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Aggregation::Min"
+                        },
+                        "tag": {
+                            "const": "Aggregation::Min"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Aggregation::Latest"
+                        },
+                        "tag": {
+                            "const": "Aggregation::Latest"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Aggregation::Average"
+                        },
+                        "tag": {
+                            "const": "Aggregation::Average"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Aggregation::VelWeighted"
+                        },
+                        "tag": {
+                            "const": "Aggregation::VelWeighted"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Aggregation::PressureWeighted"
+                        },
+                        "tag": {
+                            "const": "Aggregation::PressureWeighted"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "Aggregation"
+        },
+        "Aggregation::Average": {
+            "items": [],
+            "type": "array",
+            "typeName": "Aggregation::Average"
+        },
+        "Aggregation::Latest": {
+            "items": [],
+            "type": "array",
+            "typeName": "Aggregation::Latest"
+        },
+        "Aggregation::Max": {
+            "items": [],
+            "type": "array",
+            "typeName": "Aggregation::Max"
+        },
+        "Aggregation::Min": {
+            "items": [],
+            "type": "array",
+            "typeName": "Aggregation::Min"
+        },
+        "Aggregation::PressureWeighted": {
+            "items": [],
+            "type": "array",
+            "typeName": "Aggregation::PressureWeighted"
+        },
+        "Aggregation::VelWeighted": {
+            "items": [],
+            "type": "array",
+            "typeName": "Aggregation::VelWeighted"
+        },
+        "AllowInfinity": {
+            "oneOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "const": "inf"
+                },
+                {
+                    "const": "-inf"
+                }
+            ],
+            "typeName": "AllowInfinity"
+        },
+        "AudioFx*": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "intensity": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "rate": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "intensity",
+                                "mix",
+                                "rate"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Chorus"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "attack": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "compression": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "output": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "release": {
+                                    "$ref": "#/definitions/SyncFreqModel"
+                                }
+                            },
+                            "required": [
+                                "attack",
+                                "bypass",
+                                "compression",
+                                "mix",
+                                "output",
+                                "release"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Compressor"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "delayTime": {
+                                    "$ref": "#/definitions/SyncFreqModel"
+                                },
+                                "feedback": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "pingPong": {
+                                    "type": "boolean"
+                                },
+                                "reverse": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "delayTime",
+                                "feedback",
+                                "mix",
+                                "pingPong",
+                                "reverse"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Delay"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "asymmetry": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "character": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "gain": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "makeup": {
+                                    "type": "number"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "asymmetry",
+                                "bypass",
+                                "character",
+                                "gain",
+                                "makeup",
+                                "mix"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Distortion"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "band1_freq": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "band1_gain": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "band1_q": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "band2_freq": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "band2_gain": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "band2_q": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "bypass": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "band1_freq",
+                                "band1_gain",
+                                "band1_q",
+                                "band2_freq",
+                                "band2_gain",
+                                "band2_q",
+                                "bypass"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Equalizer"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "cutoff": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "kind": {
+                                    "$ref": "#/definitions/FilterAudioFx::Kind"
+                                },
+                                "resonance": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "type": {
+                                    "$ref": "#/definitions/FilterAudioFx::Type"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "cutoff",
+                                "kind",
+                                "resonance",
+                                "type"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Filter"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "depth": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "feedback": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "rate": {
+                                    "$ref": "#/definitions/SyncFreqModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "depth",
+                                "feedback",
+                                "mix",
+                                "rate"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Flanger"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "gain": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "gain"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Gain"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "attack": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "chLink": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "clip": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "release": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "threshold": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "attack",
+                                "bypass",
+                                "chLink",
+                                "clip",
+                                "release",
+                                "threshold"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Limiter"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "depth": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "feedback": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "rate": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "spread": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "depth",
+                                "feedback",
+                                "mix",
+                                "rate",
+                                "spread"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Phaser"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "Decay": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "Density": {
+                                    "$ref": "#/definitions/LocalParameter"
+                                },
+                                "Diffusion": {
+                                    "$ref": "#/definitions/LocalParameter"
+                                },
+                                "High Cut": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "Low Cut": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "Mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "Mod Amount": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "Mod Rate": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "Pre-delay": {
+                                    "$ref": "#/definitions/LocalParameter"
+                                },
+                                "bypass": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "Decay",
+                                "Density",
+                                "Diffusion",
+                                "High Cut",
+                                "Low Cut",
+                                "Mix",
+                                "Mod Amount",
+                                "Mod Rate",
+                                "Pre-delay",
+                                "bypass"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Reverb"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "freq": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "freq",
+                                "mix"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "RingModulator"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "AudioFx*"
+        },
+        "AudioFxChain": {
+            "properties": {
+                "bypass": {
+                    "type": "boolean"
+                },
+                "effects": {
+                    "items": {
+                        "$ref": "#/definitions/AudioFx*"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "bypass",
+                "effects"
+            ],
+            "type": "object",
+            "typeName": "AudioFxChain"
+        },
+        "Block*": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "algorithmParams": {
+                                    "properties": {
+                                        "ampFloor": {
+                                            "type": "number"
+                                        },
+                                        "analysisFreq": {
+                                            "type": "number"
+                                        },
+                                        "freqDrift": {
+                                            "type": "number"
+                                        },
+                                        "fundamental": {
+                                            "oneOf": [
+                                                {
+                                                    "type": "null"
+                                                },
+                                                {
+                                                    "type": "number"
+                                                }
+                                            ]
+                                        },
+                                        "hopSamples": {
+                                            "type": "integer"
+                                        },
+                                        "partialSeparationHz": {
+                                            "type": "number"
+                                        }
+                                    },
+                                    "required": [
+                                        "ampFloor",
+                                        "analysisFreq",
+                                        "freqDrift",
+                                        "fundamental",
+                                        "hopSamples",
+                                        "partialSeparationHz"
+                                    ],
+                                    "type": "object"
+                                },
+                                "file": {
+                                    "oneOf": [
+                                        {
+                                            "type": "null"
+                                        },
+                                        {
+                                            "$ref": "#/definitions/LoadedAudioFile"
+                                        }
+                                    ]
+                                },
+                                "loop": {
+                                    "type": "boolean"
+                                },
+                                "loopLength": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "loopStart": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "normalize": {
+                                    "$ref": "#/definitions/NormalizationMode"
+                                },
+                                "startSlice": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "algorithmParams",
+                                "file",
+                                "loop",
+                                "loopLength",
+                                "loopStart",
+                                "normalize",
+                                "startSlice"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "AdditiveSample"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "AmpMod"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "balance": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "brightness": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "fullSpectrum": {
+                                    "type": "boolean"
+                                },
+                                "sharpness": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "balance",
+                                "brightness",
+                                "fullSpectrum",
+                                "sharpness"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "BasicOscillator"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                },
+                                "text": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "parameters",
+                                "text"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Comment"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Compress"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Deresonate"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Distortion"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "spectrum": {
+                                    "items": {
+                                        "type": "number"
+                                    },
+                                    "type": "array"
+                                }
+                            },
+                            "required": [
+                                "spectrum"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "DrawSpectrum"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "altitude": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "cutoff": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "keyTrack": {
+                                    "type": "boolean"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "resonance": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "width": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "altitude",
+                                "cutoff",
+                                "keyTrack",
+                                "mix",
+                                "resonance",
+                                "width"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Filter"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "amplitudeExpression": {
+                                    "$ref": "#/definitions/FormulaModel"
+                                },
+                                "frequencyExpression": {
+                                    "$ref": "#/definitions/FormulaModel"
+                                },
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "amplitudeExpression",
+                                "frequencyExpression",
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Formula"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "amplitudeExpression": {
+                                    "$ref": "#/definitions/FormulaModel"
+                                },
+                                "frequencyExpression": {
+                                    "$ref": "#/definitions/FormulaModel"
+                                },
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "amplitudeExpression",
+                                "frequencyExpression",
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "FormulaFx"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "HarmonicDetune"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Identity"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "channels": {
+                                    "items": {
+                                        "$ref": "#/definitions/Channel*"
+                                    },
+                                    "type": "array"
+                                },
+                                "nextChannelId": {
+                                    "type": "integer"
+                                }
+                            },
+                            "required": [
+                                "channels",
+                                "nextChannelId"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Mixer"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "module": {
+                                    "$ref": "#/definitions/Module*"
+                                },
+                                "moduleName": {
+                                    "type": "string"
+                                },
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup<Id>"
+                                }
+                            },
+                            "required": [
+                                "module",
+                                "moduleName",
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Module"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Noisify"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Reduce"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Resonator"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Route"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "brightness": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "cycleFreq": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "cyclePos": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "fullSpectrum": {
+                                    "type": "boolean"
+                                },
+                                "sharpness": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "brightness",
+                                "cycleFreq",
+                                "cyclePos",
+                                "fullSpectrum",
+                                "sharpness"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "ShapingOscillator"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "SidechainFilter"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "StretchTune"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Transpose"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "detune": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "entropy": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "mix": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "numVoices": {
+                                    "type": "integer"
+                                },
+                                "phaseAlign": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "spread": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "detune",
+                                "entropy",
+                                "mix",
+                                "numVoices",
+                                "phaseAlign",
+                                "spread"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Unison"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "parameters": {
+                                    "$ref": "#/definitions/ParameterGroup"
+                                }
+                            },
+                            "required": [
+                                "parameters"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "WaterfallGlide"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "file": {
+                                    "oneOf": [
+                                        {
+                                            "type": "null"
+                                        },
+                                        {
+                                            "$ref": "#/definitions/LoadedWaveTableFile"
+                                        }
+                                    ]
+                                },
+                                "position": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "file",
+                                "position"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "WaveTable"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "Block*"
+        },
+        "BuiltinEnvelope": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/BuiltinEnvelope::Flat"
+                        },
+                        "tag": {
+                            "const": "BuiltinEnvelope::Flat"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/BuiltinEnvelope::Passthrough"
+                        },
+                        "tag": {
+                            "const": "BuiltinEnvelope::Passthrough"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "BuiltinEnvelope"
+        },
+        "BuiltinEnvelope::Flat": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "BuiltinEnvelope::Flat"
+        },
+        "BuiltinEnvelope::Passthrough": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "BuiltinEnvelope::Passthrough"
+        },
+        "Channel": {
+            "properties": {
+                "id": {
+                    "type": "string"
+                },
+                "level": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "pan": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "id",
+                "level",
+                "pan"
+            ],
+            "type": "object",
+            "typeName": "Channel"
+        },
+        "Channel*": {
+            "$ref": "#/definitions/Channel",
+            "typeName": "Channel*"
+        },
+        "ContinuousSource": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::Disabled"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::Disabled"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::Gate"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::Gate"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::VelocityGate"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::VelocityGate"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::ChannelOrPolyAftertouch"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::ChannelOrPolyAftertouch"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::ChannelPressure"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::ChannelPressure"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::PolyAftertouch"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::PolyAftertouch"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ContinuousSource::Controller"
+                        },
+                        "tag": {
+                            "const": "ContinuousSource::Controller"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "ContinuousSource"
+        },
+        "ContinuousSource::ChannelOrPolyAftertouch": {
+            "items": [],
+            "type": "array",
+            "typeName": "ContinuousSource::ChannelOrPolyAftertouch"
+        },
+        "ContinuousSource::ChannelPressure": {
+            "items": [],
+            "type": "array",
+            "typeName": "ContinuousSource::ChannelPressure"
+        },
+        "ContinuousSource::Controller": {
+            "items": [
+                {
+                    "type": "integer"
+                }
+            ],
+            "type": "array",
+            "typeName": "ContinuousSource::Controller"
+        },
+        "ContinuousSource::Disabled": {
+            "items": [],
+            "type": "array",
+            "typeName": "ContinuousSource::Disabled"
+        },
+        "ContinuousSource::Gate": {
+            "items": [
+                {
+                    "type": "number"
+                }
+            ],
+            "type": "array",
+            "typeName": "ContinuousSource::Gate"
+        },
+        "ContinuousSource::PolyAftertouch": {
+            "items": [],
+            "type": "array",
+            "typeName": "ContinuousSource::PolyAftertouch"
+        },
+        "ContinuousSource::VelocityGate": {
+            "items": [],
+            "type": "array",
+            "typeName": "ContinuousSource::VelocityGate"
+        },
+        "EnvelopeSegment": {
+            "properties": {
+                "curve": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "duration": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "endAmplitude": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "curve",
+                "duration",
+                "endAmplitude"
+            ],
+            "type": "object",
+            "typeName": "EnvelopeSegment"
+        },
+        "EnvelopeSegment*": {
+            "$ref": "#/definitions/EnvelopeSegment",
+            "typeName": "EnvelopeSegment*"
+        },
+        "FilterAudioFx::Kind": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/FilterAudioFx::Kind::Ladder"
+                        },
+                        "tag": {
+                            "const": "FilterAudioFx::Kind::Ladder"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/FilterAudioFx::Kind::SVF"
+                        },
+                        "tag": {
+                            "const": "FilterAudioFx::Kind::SVF"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "FilterAudioFx::Kind"
+        },
+        "FilterAudioFx::Kind::Ladder": {
+            "items": [],
+            "type": "array",
+            "typeName": "FilterAudioFx::Kind::Ladder"
+        },
+        "FilterAudioFx::Kind::SVF": {
+            "items": [],
+            "type": "array",
+            "typeName": "FilterAudioFx::Kind::SVF"
+        },
+        "FilterAudioFx::Type": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/FilterAudioFx::Type::Lowpass"
+                        },
+                        "tag": {
+                            "const": "FilterAudioFx::Type::Lowpass"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/FilterAudioFx::Type::Bandpass"
+                        },
+                        "tag": {
+                            "const": "FilterAudioFx::Type::Bandpass"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/FilterAudioFx::Type::Highpass"
+                        },
+                        "tag": {
+                            "const": "FilterAudioFx::Type::Highpass"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "FilterAudioFx::Type"
+        },
+        "FilterAudioFx::Type::Bandpass": {
+            "items": [],
+            "type": "array",
+            "typeName": "FilterAudioFx::Type::Bandpass"
+        },
+        "FilterAudioFx::Type::Highpass": {
+            "items": [],
+            "type": "array",
+            "typeName": "FilterAudioFx::Type::Highpass"
+        },
+        "FilterAudioFx::Type::Lowpass": {
+            "items": [],
+            "type": "array",
+            "typeName": "FilterAudioFx::Type::Lowpass"
+        },
+        "FormulaModel": {
+            "properties": {
+                "text": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "text"
+            ],
+            "type": "object",
+            "typeName": "FormulaModel"
+        },
+        "Glide::TargetMode": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Glide::TargetMode::Newest"
+                        },
+                        "tag": {
+                            "const": "Glide::TargetMode::Newest"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Glide::TargetMode::Pressure"
+                        },
+                        "tag": {
+                            "const": "Glide::TargetMode::Pressure"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Glide::TargetMode::Average"
+                        },
+                        "tag": {
+                            "const": "Glide::TargetMode::Average"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "Glide::TargetMode"
+        },
+        "Glide::TargetMode::Average": {
+            "items": [],
+            "type": "array",
+            "typeName": "Glide::TargetMode::Average"
+        },
+        "Glide::TargetMode::Newest": {
+            "items": [],
+            "type": "array",
+            "typeName": "Glide::TargetMode::Newest"
+        },
+        "Glide::TargetMode::Pressure": {
+            "items": [],
+            "type": "array",
+            "typeName": "Glide::TargetMode::Pressure"
+        },
+        "GlobalSettings": {
+            "properties": {
+                "bgSpectrogramStyle": {
+                    "$ref": "#/definitions/SpectrogramMode"
+                },
+                "controllerConfigTemplate": {
+                    "properties": {
+                        "midiCcDestinations": {
+                            "items": {
+                                "oneOf": [
+                                    {
+                                        "type": "null"
+                                    },
+                                    {
+                                        "type": "integer"
+                                    }
+                                ]
+                            },
+                            "type": "array"
+                        },
+                        "midiInputConfig": {
+                            "$ref": "#/definitions/MidiInputConfig"
+                        }
+                    },
+                    "required": [
+                        "midiCcDestinations",
+                        "midiInputConfig"
+                    ],
+                    "type": "object"
+                },
+                "defaultPresetTemplatePath": {
+                    "oneOf": [
+                        {
+                            "type": "null"
+                        },
+                        {
+                            "type": "string"
+                        }
+                    ]
+                },
+                "defaultPresetTemplatePathSolo": {
+                    "oneOf": [
+                        {
+                            "type": "null"
+                        },
+                        {
+                            "type": "string"
+                        }
+                    ]
+                },
+                "extendedMidiControls": {
+                    "type": "boolean"
+                },
+                "featureFlags": {
+                    "items": {
+                        "type": "string"
+                    },
+                    "type": "array"
+                },
+                "fgSpectrogramCollapsed": {
+                    "type": "boolean"
+                },
+                "fgSpectrogramStyle": {
+                    "$ref": "#/definitions/SpectrogramMode"
+                },
+                "midiKeyboardVisible": {
+                    "type": "boolean"
+                },
+                "scrollSliders": {
+                    "type": "boolean"
+                },
+                "stickyFX": {
+                    "type": "boolean"
+                },
+                "uiScale": {
+                    "type": "number"
+                },
+                "windowSize": {
+                    "items": [
+                        {
+                            "type": "integer"
+                        },
+                        {
+                            "type": "integer"
+                        }
+                    ],
+                    "type": "array"
+                }
+            },
+            "required": [
+                "bgSpectrogramStyle",
+                "controllerConfigTemplate",
+                "defaultPresetTemplatePath",
+                "defaultPresetTemplatePathSolo",
+                "extendedMidiControls",
+                "featureFlags",
+                "fgSpectrogramCollapsed",
+                "fgSpectrogramStyle",
+                "midiKeyboardVisible",
+                "scrollSliders",
+                "stickyFX",
+                "uiScale",
+                "windowSize"
+            ],
+            "type": "object",
+            "typeName": "GlobalSettings"
+        },
+        "Intern::Id": {
+            "type": "string",
+            "typeName": "Intern::Id"
+        },
+        "LFOShape": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/LFOShape::Sine"
+                        },
+                        "tag": {
+                            "const": "LFOShape::Sine"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/LFOShape::Saw"
+                        },
+                        "tag": {
+                            "const": "LFOShape::Saw"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/LFOShape::Square"
+                        },
+                        "tag": {
+                            "const": "LFOShape::Square"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/LFOShape::Triangle"
+                        },
+                        "tag": {
+                            "const": "LFOShape::Triangle"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/LFOShape::Random"
+                        },
+                        "tag": {
+                            "const": "LFOShape::Random"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "LFOShape"
+        },
+        "LFOShape::Random": {
+            "items": [],
+            "type": "array",
+            "typeName": "LFOShape::Random"
+        },
+        "LFOShape::Saw": {
+            "items": [],
+            "type": "array",
+            "typeName": "LFOShape::Saw"
+        },
+        "LFOShape::Sine": {
+            "items": [],
+            "type": "array",
+            "typeName": "LFOShape::Sine"
+        },
+        "LFOShape::Square": {
+            "items": [],
+            "type": "array",
+            "typeName": "LFOShape::Square"
+        },
+        "LFOShape::Triangle": {
+            "items": [],
+            "type": "array",
+            "typeName": "LFOShape::Triangle"
+        },
+        "Layer": {
+            "properties": {
+                "collapsed": {
+                    "type": "boolean"
+                },
+                "color": {
+                    "items": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "type": "number"
+                        }
+                    ],
+                    "type": "array"
+                },
+                "effectBlocks": {
+                    "items": {
+                        "$ref": "#/definitions/Layer::SubBlock*"
+                    },
+                    "type": "array"
+                },
+                "envelope": {
+                    "$ref": "#/definitions/LayerEnvelope"
+                },
+                "generatorBlock": {
+                    "$ref": "#/definitions/Layer::SubBlock*"
+                },
+                "id": {
+                    "$ref": "#/definitions/Intern::Id"
+                },
+                "level": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "muted": {
+                    "type": "boolean"
+                },
+                "pan": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "pitch": {
+                    "$ref": "#/definitions/PitchModel"
+                },
+                "volume": {
+                    "$ref": "#/definitions/LocalParameter"
+                }
+            },
+            "required": [
+                "collapsed",
+                "color",
+                "effectBlocks",
+                "envelope",
+                "generatorBlock",
+                "id",
+                "level",
+                "muted",
+                "pan",
+                "pitch",
+                "volume"
+            ],
+            "type": "object",
+            "typeName": "Layer"
+        },
+        "Layer*": {
+            "$ref": "#/definitions/Layer",
+            "typeName": "Layer*"
+        },
+        "Layer::SubBlock": {
+            "properties": {
+                "block": {
+                    "$ref": "#/definitions/Block*"
+                },
+                "bypassed": {
+                    "type": "boolean"
+                },
+                "id": {
+                    "$ref": "#/definitions/Intern::Id"
+                },
+                "inputBindings": {
+                    "items": {
+                        "items": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "$ref": "#/definitions/SubBlock::Target"
+                            }
+                        ],
+                        "type": "array"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "block",
+                "bypassed",
+                "id",
+                "inputBindings"
+            ],
+            "type": "object",
+            "typeName": "Layer::SubBlock"
+        },
+        "Layer::SubBlock*": {
+            "$ref": "#/definitions/Layer::SubBlock",
+            "typeName": "Layer::SubBlock*"
+        },
+        "LayerEnvelope": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/BuiltinEnvelope"
+                        },
+                        "tag": {
+                            "const": "BuiltinEnvelope"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Custom"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Custom"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "LayerEnvelope"
+        },
+        "LoadedAudioFile": {
+            "properties": {
+                "data": {
+                    "oneOf": [
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/LoadedAudioFile::Wav"
+                                },
+                                "tag": {
+                                    "const": "LoadedAudioFile::Wav"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/LoadedAudioFile::Utu"
+                                },
+                                "tag": {
+                                    "const": "LoadedAudioFile::Utu"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        }
+                    ]
+                },
+                "filename": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "data",
+                "filename"
+            ],
+            "type": "object",
+            "typeName": "LoadedAudioFile"
+        },
+        "LoadedAudioFile::Utu": {
+            "$ref": "#/definitions/LoadedUtuFile",
+            "typeName": "LoadedAudioFile::Utu"
+        },
+        "LoadedAudioFile::Wav": {
+            "$ref": "#/definitions/LoadedWavFile",
+            "typeName": "LoadedAudioFile::Wav"
+        },
+        "LoadedUtuFile": {
+            "properties": {
+                "fundamental": {
+                    "type": "number"
+                },
+                "numPartials": {
+                    "type": "integer"
+                },
+                "slices": {
+                    "items": {
+                        "$ref": "#/definitions/Slice"
+                    },
+                    "type": "array"
+                },
+                "stepSize": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "fundamental",
+                "numPartials",
+                "slices",
+                "stepSize"
+            ],
+            "type": "object",
+            "typeName": "LoadedUtuFile"
+        },
+        "LoadedWavFile": {
+            "properties": {
+                "buffer": {
+                    "type": "string"
+                },
+                "sampleRate": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "buffer",
+                "sampleRate"
+            ],
+            "type": "object",
+            "typeName": "LoadedWavFile"
+        },
+        "LoadedWaveTableFile": {
+            "properties": {
+                "buffer": {
+                    "type": "string"
+                },
+                "cycleLength": {
+                    "type": "integer"
+                },
+                "filename": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "buffer",
+                "cycleLength",
+                "filename"
+            ],
+            "type": "object",
+            "typeName": "LoadedWaveTableFile"
+        },
+        "LocalParameter": {
+            "$ref": "#/definitions/AllowInfinity",
+            "typeName": "LocalParameter"
+        },
+        "MSEGPoint": {
+            "properties": {
+                "amplitude": {
+                    "$ref": "#/definitions/LocalParameter"
+                },
+                "curve": {
+                    "$ref": "#/definitions/LocalParameter"
+                },
+                "time": {
+                    "$ref": "#/definitions/LocalParameter"
+                }
+            },
+            "required": [
+                "amplitude",
+                "curve",
+                "time"
+            ],
+            "type": "object",
+            "typeName": "MSEGPoint"
+        },
+        "MSEGPoint*": {
+            "$ref": "#/definitions/MSEGPoint",
+            "typeName": "MSEGPoint*"
+        },
+        "MSEGShape": {
+            "properties": {
+                "points": {
+                    "items": {
+                        "$ref": "#/definitions/MSEGPoint*"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "points"
+            ],
+            "type": "object",
+            "typeName": "MSEGShape"
+        },
+        "MasterChannel": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/MasterChannel::One"
+                        },
+                        "tag": {
+                            "const": "MasterChannel::One"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/MasterChannel::Sixteen"
+                        },
+                        "tag": {
+                            "const": "MasterChannel::Sixteen"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "MasterChannel"
+        },
+        "MasterChannel::One": {
+            "items": [],
+            "type": "array",
+            "typeName": "MasterChannel::One"
+        },
+        "MasterChannel::Sixteen": {
+            "items": [],
+            "type": "array",
+            "typeName": "MasterChannel::Sixteen"
+        },
+        "MidiFx*": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "continuity": {
+                                    "type": "boolean"
+                                },
+                                "pattern": {
+                                    "type": "string"
+                                },
+                                "speed": {
+                                    "$ref": "#/definitions/SyncFreqModel"
+                                },
+                                "swing": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "continuity",
+                                "pattern",
+                                "speed",
+                                "swing"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Arpeggiator"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "graceWindow": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "simplicity": {
+                                    "type": "integer"
+                                },
+                                "smoothing": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "graceWindow",
+                                "simplicity",
+                                "smoothing"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "DriftTune"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "glideRange": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "graceWindow": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "smoothing": {
+                                    "$ref": "#/definitions/ParameterModel"
+                                },
+                                "targetMode": {
+                                    "$ref": "#/definitions/Glide::TargetMode"
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "glideRange",
+                                "graceWindow",
+                                "smoothing",
+                                "targetMode"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Glide"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "bypass"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Latch"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "bypass"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "NoteContinuity"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "sostenutoCc": {
+                                    "oneOf": [
+                                        {
+                                            "type": "null"
+                                        },
+                                        {
+                                            "type": "integer"
+                                        }
+                                    ]
+                                },
+                                "sustainCc": {
+                                    "oneOf": [
+                                        {
+                                            "type": "null"
+                                        },
+                                        {
+                                            "type": "integer"
+                                        }
+                                    ]
+                                }
+                            },
+                            "required": [
+                                "bypass",
+                                "sostenutoCc",
+                                "sustainCc"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Pedals"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "bypass": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "bypass"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "ToMonophonic"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "properties": {
+                                "a4": {
+                                    "type": "number"
+                                },
+                                "bypass": {
+                                    "type": "boolean"
+                                },
+                                "tuning": {
+                                    "$ref": "#/definitions/TuningConfiguration"
+                                }
+                            },
+                            "required": [
+                                "a4",
+                                "bypass",
+                                "tuning"
+                            ],
+                            "type": "object"
+                        },
+                        "type": {
+                            "const": "Tuning"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "type"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "MidiFx*"
+        },
+        "MidiFxChain": {
+            "properties": {
+                "chain": {
+                    "items": {
+                        "$ref": "#/definitions/MidiFx*"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "chain"
+            ],
+            "type": "object",
+            "typeName": "MidiFxChain"
+        },
+        "MidiInputConfig": {
+            "properties": {
+                "masterChannel": {
+                    "$ref": "#/definitions/MasterChannel"
+                },
+                "pressure": {
+                    "$ref": "#/definitions/ContinuousSource"
+                },
+                "timbre": {
+                    "$ref": "#/definitions/ContinuousSource"
+                }
+            },
+            "required": [
+                "masterChannel",
+                "pressure",
+                "timbre"
+            ],
+            "type": "object",
+            "typeName": "MidiInputConfig"
+        },
+        "Modulator": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::KeyTrack"
+                        },
+                        "tag": {
+                            "const": "Modulator::KeyTrack"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::Macro"
+                        },
+                        "tag": {
+                            "const": "Modulator::Macro"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::Envelope"
+                        },
+                        "tag": {
+                            "const": "Modulator::Envelope"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::MSEG"
+                        },
+                        "tag": {
+                            "const": "Modulator::MSEG"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::LFO"
+                        },
+                        "tag": {
+                            "const": "Modulator::LFO"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::Noise"
+                        },
+                        "tag": {
+                            "const": "Modulator::Noise"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::Formula"
+                        },
+                        "tag": {
+                            "const": "Modulator::Formula"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/Modulator::Route"
+                        },
+                        "tag": {
+                            "const": "Modulator::Route"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "Modulator"
+        },
+        "Modulator::Envelope": {
+            "properties": {
+                "forceCustomEditorMode": {
+                    "type": "boolean"
+                },
+                "releaseSegmentIndex": {
+                    "type": "integer"
+                },
+                "segments": {
+                    "items": {
+                        "$ref": "#/definitions/EnvelopeSegment*"
+                    },
+                    "type": "array"
+                },
+                "startAmplitude": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "forceCustomEditorMode",
+                "releaseSegmentIndex",
+                "segments",
+                "startAmplitude"
+            ],
+            "type": "object",
+            "typeName": "Modulator::Envelope"
+        },
+        "Modulator::Formula": {
+            "properties": {
+                "expr": {
+                    "$ref": "#/definitions/FormulaModel"
+                },
+                "params": {
+                    "$ref": "#/definitions/ParameterGroup"
+                }
+            },
+            "required": [
+                "expr",
+                "params"
+            ],
+            "type": "object",
+            "typeName": "Modulator::Formula"
+        },
+        "Modulator::KeyTrack": {
+            "properties": {
+                "centerKey": {
+                    "type": "integer"
+                },
+                "range": {
+                    "type": "integer"
+                }
+            },
+            "required": [
+                "centerKey",
+                "range"
+            ],
+            "type": "object",
+            "typeName": "Modulator::KeyTrack"
+        },
+        "Modulator::LFO": {
+            "properties": {
+                "frequency": {
+                    "$ref": "#/definitions/SyncFreqModel"
+                },
+                "phase": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "retrig": {
+                    "type": "boolean"
+                },
+                "shape": {
+                    "$ref": "#/definitions/LFOShape"
+                },
+                "symmetric": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "frequency",
+                "phase",
+                "retrig",
+                "shape",
+                "symmetric"
+            ],
+            "type": "object",
+            "typeName": "Modulator::LFO"
+        },
+        "Modulator::MSEG": {
+            "properties": {
+                "gridSegments": {
+                    "type": "integer"
+                },
+                "loop": {
+                    "type": "boolean"
+                },
+                "phase": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "points": {
+                    "items": {
+                        "$ref": "#/definitions/MSEGPoint*"
+                    },
+                    "type": "array"
+                },
+                "rate": {
+                    "$ref": "#/definitions/SyncFreqModel"
+                },
+                "retrig": {
+                    "type": "boolean"
+                },
+                "snap": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "gridSegments",
+                "loop",
+                "phase",
+                "points",
+                "rate",
+                "retrig",
+                "snap"
+            ],
+            "type": "object",
+            "typeName": "Modulator::MSEG"
+        },
+        "Modulator::Macro": {
+            "properties": {
+                "symmetric": {
+                    "type": "boolean"
+                },
+                "value": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "symmetric",
+                "value"
+            ],
+            "type": "object",
+            "typeName": "Modulator::Macro"
+        },
+        "Modulator::Noise": {
+            "properties": {
+                "symmetric": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "symmetric"
+            ],
+            "type": "object",
+            "typeName": "Modulator::Noise"
+        },
+        "Modulator::Route": {
+            "properties": {
+                "source": {
+                    "oneOf": [
+                        {
+                            "type": "null"
+                        },
+                        {
+                            "$ref": "#/definitions/ParameterSource"
+                        }
+                    ]
+                }
+            },
+            "required": [
+                "source"
+            ],
+            "type": "object",
+            "typeName": "Modulator::Route"
+        },
+        "ModulatorEffect": {
+            "properties": {
+                "bypass": {
+                    "type": "boolean"
+                },
+                "source": {
+                    "oneOf": [
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Derivative"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Derivative"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Approach"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Approach"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Filter"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Filter"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Curve"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Curve"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Delay"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Delay"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Aggregate"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Aggregate"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/ModulatorEffect::Quantize"
+                                },
+                                "tag": {
+                                    "const": "ModulatorEffect::Quantize"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        }
+                    ]
+                }
+            },
+            "required": [
+                "bypass",
+                "source"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect"
+        },
+        "ModulatorEffect*": {
+            "$ref": "#/definitions/ModulatorEffect",
+            "typeName": "ModulatorEffect*"
+        },
+        "ModulatorEffect::Aggregate": {
+            "properties": {
+                "aggregation": {
+                    "$ref": "#/definitions/Aggregation"
+                }
+            },
+            "required": [
+                "aggregation"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Aggregate"
+        },
+        "ModulatorEffect::Approach": {
+            "properties": {
+                "decrease": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "increase": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "initial": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "decrease",
+                "increase",
+                "initial"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Approach"
+        },
+        "ModulatorEffect::Curve": {
+            "properties": {
+                "begin": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "curve": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "end": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "begin",
+                "curve",
+                "end"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Curve"
+        },
+        "ModulatorEffect::Delay": {
+            "properties": {
+                "delayTime": {
+                    "$ref": "#/definitions/SyncFreqModel"
+                },
+                "feedback": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "mix": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "delayTime",
+                "feedback",
+                "mix"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Delay"
+        },
+        "ModulatorEffect::Derivative": {
+            "properties": {
+                "absolute": {
+                    "type": "boolean"
+                },
+                "scale": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "smoothing": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "absolute",
+                "scale",
+                "smoothing"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Derivative"
+        },
+        "ModulatorEffect::Filter": {
+            "properties": {
+                "cutoff": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "lowHigh": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "cutoff",
+                "lowHigh"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Filter"
+        },
+        "ModulatorEffect::Quantize": {
+            "properties": {
+                "steps": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "steps"
+            ],
+            "type": "object",
+            "typeName": "ModulatorEffect::Quantize"
+        },
+        "ModulatorGroup": {
+            "properties": {
+                "modulators": {
+                    "items": {
+                        "$ref": "#/definitions/ModulatorModel*"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "modulators"
+            ],
+            "type": "object",
+            "typeName": "ModulatorGroup"
+        },
+        "ModulatorModel": {
+            "properties": {
+                "collapsed": {
+                    "type": "boolean"
+                },
+                "color": {
+                    "items": [
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "type": "number"
+                        },
+                        {
+                            "type": "number"
+                        }
+                    ],
+                    "type": "array"
+                },
+                "disabled": {
+                    "type": "boolean"
+                },
+                "globalMode": {
+                    "$ref": "#/definitions/Aggregation"
+                },
+                "id": {
+                    "$ref": "#/definitions/Intern::Id"
+                },
+                "modulatorEffects": {
+                    "items": {
+                        "$ref": "#/definitions/ModulatorEffect*"
+                    },
+                    "type": "array"
+                },
+                "source": {
+                    "$ref": "#/definitions/Modulator"
+                }
+            },
+            "required": [
+                "collapsed",
+                "color",
+                "disabled",
+                "globalMode",
+                "id",
+                "modulatorEffects",
+                "source"
+            ],
+            "type": "object",
+            "typeName": "ModulatorModel"
+        },
+        "ModulatorModel*": {
+            "$ref": "#/definitions/ModulatorModel",
+            "typeName": "ModulatorModel*"
+        },
+        "Module": {
+            "properties": {
+                "id": {
+                    "$ref": "#/definitions/Intern::Id"
+                },
+                "layers": {
+                    "items": {
+                        "$ref": "#/definitions/Layer*"
+                    },
+                    "type": "array"
+                },
+                "modulators": {
+                    "$ref": "#/definitions/ModulatorGroup"
+                },
+                "soloedSubBlock": {
+                    "oneOf": [
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/null"
+                                },
+                                "tag": {
+                                    "const": "null"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        },
+                        {
+                            "properties": {
+                                "data": {
+                                    "$ref": "#/definitions/Intern::Id"
+                                },
+                                "tag": {
+                                    "const": "Intern::Id"
+                                }
+                            },
+                            "required": [
+                                "data",
+                                "tag"
+                            ],
+                            "type": "object"
+                        }
+                    ]
+                }
+            },
+            "required": [
+                "id",
+                "layers",
+                "modulators",
+                "soloedSubBlock"
+            ],
+            "type": "object",
+            "typeName": "Module"
+        },
+        "Module*": {
+            "$ref": "#/definitions/Module",
+            "typeName": "Module*"
+        },
+        "NormalizationMode": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/NormalizationMode::Pre"
+                        },
+                        "tag": {
+                            "const": "NormalizationMode::Pre"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/NormalizationMode::Post"
+                        },
+                        "tag": {
+                            "const": "NormalizationMode::Post"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "NormalizationMode"
+        },
+        "NormalizationMode::Post": {
+            "items": [],
+            "type": "array",
+            "typeName": "NormalizationMode::Post"
+        },
+        "NormalizationMode::Pre": {
+            "items": [],
+            "type": "array",
+            "typeName": "NormalizationMode::Pre"
+        },
+        "ParameterGroup": {
+            "properties": {
+                "params": {
+                    "items": {
+                        "items": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "$ref": "#/definitions/ParameterModel"
+                            }
+                        ],
+                        "type": "array"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "params"
+            ],
+            "type": "object",
+            "typeName": "ParameterGroup"
+        },
+        "ParameterGroup<Id>": {
+            "properties": {
+                "params": {
+                    "items": {
+                        "items": [
+                            {
+                                "$ref": "#/definitions/Intern::Id"
+                            },
+                            {
+                                "$ref": "#/definitions/ParameterModel"
+                            }
+                        ],
+                        "type": "array"
+                    },
+                    "type": "array"
+                }
+            },
+            "required": [
+                "params"
+            ],
+            "type": "object",
+            "typeName": "ParameterGroup<Id>"
+        },
+        "ParameterModel": {
+            "properties": {
+                "bias": {
+                    "$ref": "#/definitions/LocalParameter"
+                },
+                "receives": {
+                    "items": {
+                        "$ref": "#/definitions/ParameterReceive"
+                    },
+                    "type": "array"
+                },
+                "starredName": {
+                    "oneOf": [
+                        {
+                            "type": "null"
+                        },
+                        {
+                            "$ref": "#/definitions/StarredName"
+                        }
+                    ]
+                }
+            },
+            "required": [
+                "bias",
+                "receives",
+                "starredName"
+            ],
+            "type": "object",
+            "typeName": "ParameterModel"
+        },
+        "ParameterReceive": {
+            "properties": {
+                "source": {
+                    "$ref": "#/definitions/ParameterSource"
+                },
+                "weight": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "source",
+                "weight"
+            ],
+            "type": "object",
+            "typeName": "ParameterReceive"
+        },
+        "ParameterSource": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Velocity"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Velocity"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Pressure"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Pressure"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Timbre"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Timbre"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Random"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Random"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::ModWheel"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::ModWheel"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Expression"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Expression"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::PitchWheel"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::PitchWheel"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/ParameterSource::Custom"
+                        },
+                        "tag": {
+                            "const": "ParameterSource::Custom"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "ParameterSource"
+        },
+        "ParameterSource::Custom": {
+            "properties": {
+                "name": {
+                    "oneOf": [
+                        {
+                            "type": "null"
+                        },
+                        {
+                            "$ref": "#/definitions/Intern::Id"
+                        }
+                    ]
+                }
+            },
+            "required": [
+                "name"
+            ],
+            "type": "object",
+            "typeName": "ParameterSource::Custom"
+        },
+        "ParameterSource::Expression": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::Expression"
+        },
+        "ParameterSource::ModWheel": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::ModWheel"
+        },
+        "ParameterSource::PitchWheel": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::PitchWheel"
+        },
+        "ParameterSource::Pressure": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::Pressure"
+        },
+        "ParameterSource::Random": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::Random"
+        },
+        "ParameterSource::Timbre": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::Timbre"
+        },
+        "ParameterSource::Velocity": {
+            "properties": {},
+            "required": [],
+            "type": "object",
+            "typeName": "ParameterSource::Velocity"
+        },
+        "Partial": {
+            "items": [
+                {
+                    "type": "number"
+                },
+                {
+                    "type": "number"
+                },
+                {
+                    "type": "number"
+                }
+            ],
+            "type": "array",
+            "typeName": "Partial"
+        },
+        "PitchModel": {
+            "properties": {
+                "keyTrack": {
+                    "type": "boolean"
+                },
+                "pitch": {
+                    "$ref": "#/definitions/ParameterModel"
+                }
+            },
+            "required": [
+                "keyTrack",
+                "pitch"
+            ],
+            "type": "object",
+            "typeName": "PitchModel"
+        },
+        "Radical1EmbeddedPatch": {
+            "properties": {
+                "controller": {
+                    "properties": {
+                        "midiCcDestinations": {
+                            "items": {
+                                "oneOf": [
+                                    {
+                                        "type": "null"
+                                    },
+                                    {
+                                        "type": "integer"
+                                    }
+                                ]
+                            },
+                            "type": "array"
+                        },
+                        "midiInputConfig": {
+                            "$ref": "#/definitions/MidiInputConfig"
+                        }
+                    },
+                    "required": [
+                        "midiCcDestinations",
+                        "midiInputConfig"
+                    ],
+                    "type": "object"
+                },
+                "patch": {
+                    "$ref": "#/definitions/Radical1Patch"
+                }
+            },
+            "required": [
+                "controller",
+                "patch"
+            ],
+            "type": "object",
+            "typeName": "Radical1EmbeddedPatch"
+        },
+        "Radical1Patch": {
+            "properties": {
+                "applyLimiter": {
+                    "type": "boolean"
+                },
+                "controlsVisible": {
+                    "type": "boolean"
+                },
+                "effects": {
+                    "$ref": "#/definitions/AudioFxChain"
+                },
+                "fxCollapsed": {
+                    "type": "boolean"
+                },
+                "fxVisible": {
+                    "type": "boolean"
+                },
+                "gain": {
+                    "$ref": "#/definitions/LocalParameter"
+                },
+                "midiFXCollapsed": {
+                    "type": "boolean"
+                },
+                "midiFXVisible": {
+                    "type": "boolean"
+                },
+                "midiFx": {
+                    "$ref": "#/definitions/MidiFxChain"
+                },
+                "pitchBendRange": {
+                    "type": "integer"
+                },
+                "polyphony": {
+                    "type": "integer"
+                },
+                "spectralVisible": {
+                    "type": "boolean"
+                },
+                "synth": {
+                    "$ref": "#/definitions/Module*"
+                }
+            },
+            "required": [
+                "applyLimiter",
+                "controlsVisible",
+                "effects",
+                "fxCollapsed",
+                "fxVisible",
+                "gain",
+                "midiFXCollapsed",
+                "midiFXVisible",
+                "midiFx",
+                "pitchBendRange",
+                "polyphony",
+                "spectralVisible",
+                "synth"
+            ],
+            "type": "object",
+            "typeName": "Radical1Patch"
+        },
+        "Slice": {
+            "items": {
+                "$ref": "#/definitions/Partial"
+            },
+            "type": "array",
+            "typeName": "Slice"
+        },
+        "SpectrogramMode": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/SpectrogramMode::None"
+                        },
+                        "tag": {
+                            "const": "SpectrogramMode::None"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/SpectrogramMode::Partials3D"
+                        },
+                        "tag": {
+                            "const": "SpectrogramMode::Partials3D"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/SpectrogramMode::PartialsFlat"
+                        },
+                        "tag": {
+                            "const": "SpectrogramMode::PartialsFlat"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "SpectrogramMode"
+        },
+        "SpectrogramMode::None": {
+            "items": [],
+            "type": "array",
+            "typeName": "SpectrogramMode::None"
+        },
+        "SpectrogramMode::Partials3D": {
+            "items": [],
+            "type": "array",
+            "typeName": "SpectrogramMode::Partials3D"
+        },
+        "SpectrogramMode::PartialsFlat": {
+            "items": [],
+            "type": "array",
+            "typeName": "SpectrogramMode::PartialsFlat"
+        },
+        "StarredName": {
+            "properties": {
+                "name": {
+                    "$ref": "#/definitions/Intern::Id"
+                },
+                "slotIndex": {
+                    "type": "integer"
+                }
+            },
+            "required": [
+                "name",
+                "slotIndex"
+            ],
+            "type": "object",
+            "typeName": "StarredName"
+        },
+        "SubBlock::Target": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/SubBlock::Target::BlockTarget"
+                        },
+                        "tag": {
+                            "const": "SubBlock::Target::BlockTarget"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/SubBlock::Target::InputTarget"
+                        },
+                        "tag": {
+                            "const": "SubBlock::Target::InputTarget"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/SubBlock::Target::LayerTarget"
+                        },
+                        "tag": {
+                            "const": "SubBlock::Target::LayerTarget"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "SubBlock::Target"
+        },
+        "SubBlock::Target::BlockTarget": {
+            "$ref": "#/definitions/Intern::Id",
+            "typeName": "SubBlock::Target::BlockTarget"
+        },
+        "SubBlock::Target::InputTarget": {
+            "type": "string",
+            "typeName": "SubBlock::Target::InputTarget"
+        },
+        "SubBlock::Target::LayerTarget": {
+            "$ref": "#/definitions/Intern::Id",
+            "typeName": "SubBlock::Target::LayerTarget"
+        },
+        "SyncFreqModel": {
+            "properties": {
+                "frequency": {
+                    "$ref": "#/definitions/ParameterModel"
+                },
+                "sync": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "frequency",
+                "sync"
+            ],
+            "type": "object",
+            "typeName": "SyncFreqModel"
+        },
+        "TuningConfiguration": {
+            "oneOf": [
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/TuningConfiguration::Standard"
+                        },
+                        "tag": {
+                            "const": "TuningConfiguration::Standard"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                },
+                {
+                    "properties": {
+                        "data": {
+                            "$ref": "#/definitions/TuningConfiguration::Primodal12"
+                        },
+                        "tag": {
+                            "const": "TuningConfiguration::Primodal12"
+                        }
+                    },
+                    "required": [
+                        "data",
+                        "tag"
+                    ],
+                    "type": "object"
+                }
+            ],
+            "typeName": "TuningConfiguration"
+        },
+        "TuningConfiguration::Primodal12": {
+            "items": [
+                {
+                    "type": "integer"
+                },
+                {
+                    "type": "integer"
+                }
+            ],
+            "type": "array",
+            "typeName": "TuningConfiguration::Primodal12"
+        },
+        "TuningConfiguration::Standard": {
+            "items": [],
+            "type": "array",
+            "typeName": "TuningConfiguration::Standard"
+        },
+        "null": {
+            "type": "null",
+            "typeName": "null"
+        }
+    },
+    "oneOf": [
+        {
+            "properties": {
+                "data": {
+                    "$ref": "#/definitions/Radical1Patch"
+                },
+                "type": {
+                    "const": "Radical1Patch"
+                },
+                "version": {
+                    "const": 166
+                },
+                "~metadata": {}
+            },
+            "required": [
+                "data",
+                "type",
+                "version",
+                "~metadata"
+            ],
+            "type": "object"
+        },
+        {
+            "properties": {
+                "data": {
+                    "$ref": "#/definitions/Radical1EmbeddedPatch"
+                },
+                "type": {
+                    "const": "Radical1EmbeddedPatch"
+                },
+                "version": {
+                    "const": 166
+                },
+                "~metadata": {}
+            },
+            "required": [
+                "data",
+                "type",
+                "version",
+                "~metadata"
+            ],
+            "type": "object"
+        },
+        {
+            "properties": {
+                "data": {
+                    "$ref": "#/definitions/GlobalSettings"
+                },
+                "type": {
+                    "const": "GlobalSettings"
+                },
+                "version": {
+                    "const": 166
+                },
+                "~metadata": {}
+            },
+            "required": [
+                "data",
+                "type",
+                "version",
+                "~metadata"
+            ],
+            "type": "object"
+        },
+        {
+            "properties": {
+                "data": {
+                    "$ref": "#/definitions/Module"
+                },
+                "type": {
+                    "const": "Module"
+                },
+                "version": {
+                    "const": 166
+                },
+                "~metadata": {}
+            },
+            "required": [
+                "data",
+                "type",
+                "version",
+                "~metadata"
+            ],
+            "type": "object"
+        },
+        {
+            "properties": {
+                "data": {
+                    "$ref": "#/definitions/MSEGShape"
+                },
+                "type": {
+                    "const": "MSEGShape"
+                },
+                "version": {
+                    "const": 166
+                },
+                "~metadata": {}
+            },
+            "required": [
+                "data",
+                "type",
+                "version",
+                "~metadata"
+            ],
+            "type": "object"
+        }
+    ]
+}

@@ -1,0 +1,196 @@
+{
+  "data": {
+    "applyLimiter": false,
+    "controlsVisible": true,
+    "effects": {
+      "bypass": false,
+      "effects": []
+    },
+    "fxCollapsed": false,
+    "fxVisible": false,
+    "gain": 1.0,
+    "midiFXCollapsed": false,
+    "midiFXVisible": false,
+    "midiFx": {
+      "chain": [
+        {
+          "data": {
+            "bypass": false,
+            "sostenutoCc": 66,
+            "sustainCc": 64
+          },
+          "type": "Pedals"
+        }
+      ]
+    },
+    "pitchBendRange": 2,
+    "polyphony": 32,
+    "spectralVisible": true,
+    "synth": {
+      "id": "f5f4ca878a48409db9bc072743954d52:",
+      "layers": [
+        {
+          "collapsed": false,
+          "color": [
+            0.0470588244497776,
+            0.5137255191802979,
+            0.8705882430076599,
+            1.0
+          ],
+          "effectBlocks": [],
+          "envelope": {
+            "data": {
+              "name": "8ddda44023464100b79a636b8b8afd73:Envelope 1"
+            },
+            "tag": "ParameterSource::Custom"
+          },
+          "generatorBlock": {
+            "block": {
+              "data": {
+                "balance": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                },
+                "brightness": {
+                  "bias": 0.25,
+                  "receives": [],
+                  "starredName": null
+                },
+                "fullSpectrum": false,
+                "sharpness": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                }
+              },
+              "type": "BasicOscillator"
+            },
+            "bypassed": false,
+            "id": "34653746ee7744d6ba793b1064027a31:BasicOscillator",
+            "inputBindings": []
+          },
+          "id": "1da604dca6c94fa9930f35ddb4e8c2e4:Layer 1",
+          "level": {
+            "bias": 1.0,
+            "receives": [],
+            "starredName": null
+          },
+          "muted": false,
+          "pan": {
+            "bias": 0.0,
+            "receives": [],
+            "starredName": null
+          },
+          "pitch": {
+            "keyTrack": true,
+            "pitch": {
+              "bias": 0.0,
+              "receives": [],
+              "starredName": null
+            }
+          },
+          "volume": 0.1258925348520279
+        }
+      ],
+      "modulators": {
+        "modulators": [
+          {
+            "collapsed": false,
+            "color": [
+              0.3803921639919281,
+              0.8352941274642944,
+              0.11764705926179886,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "8ddda44023464100b79a636b8b8afd73:Envelope 1",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "forceCustomEditorMode": false,
+                "releaseSegmentIndex": 2,
+                "segments": [
+                  {
+                    "curve": {
+                      "bias": 0.5,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 0.0010000000474974513,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 1.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  },
+                  {
+                    "curve": {
+                      "bias": 0.15494027733802795,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 0.10000000149011612,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 0.800000011920929,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  },
+                  {
+                    "curve": {
+                      "bias": 0.30952781438827515,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 0.10000000149011612,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 0.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  }
+                ],
+                "startAmplitude": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                }
+              },
+              "tag": "Modulator::Envelope"
+            }
+          }
+        ]
+      },
+      "soloedSubBlock": {
+        "data": null,
+        "tag": "null"
+      }
+    }
+  },
+  "type": "Radical1Patch",
+  "version": 166,
+  "~metadata": {
+    "name": "Starter",
+    "author": "",
+    "comment": "",
+    "type": "Synth Misc",
+    "tags": "Solo Compatible"
+  }
+}

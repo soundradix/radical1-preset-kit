@@ -1,0 +1,6749 @@
+{
+ "audioFx": {
+  "Chorus": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "intensity": {
+      "bias": 0.006000000052154064,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "rate": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Chorus"
+   },
+   "parameters": {
+    "data.intensity": {
+     "default": 0.006000000052154064,
+     "knobMax": 0.009999999776482582,
+     "knobMin": 0.004000000189989805,
+     "label": "Intensity",
+     "max": 0.009999999776482582,
+     "min": 0.004000000189989805,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "4.0ms",
+       "value": 0.004000000189989805
+      },
+      {
+       "knob": 0.25,
+       "text": "5.5ms",
+       "value": 0.005499999970197678
+      },
+      {
+       "knob": 0.5,
+       "text": "7.0ms",
+       "value": 0.007000000216066837
+      },
+      {
+       "knob": 0.75,
+       "text": "8.5ms",
+       "value": 0.008500000461935997
+      },
+      {
+       "knob": 1.0,
+       "text": "10.0ms",
+       "value": 0.009999999776482582
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 0.005999999586492777,
+     "weightMin": -0.005999999586492777
+    },
+    "data.mix": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.rate": {
+     "default": 0.5,
+     "knobMax": 10.0,
+     "knobMin": 0.009999999776482582,
+     "label": "Rate",
+     "max": 10.0,
+     "min": 0.009999999776482582,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.009999999776482582
+      },
+      {
+       "knob": 0.25,
+       "text": "0.6 Hz",
+       "value": 0.6418450474739075
+      },
+      {
+       "knob": 0.5,
+       "text": "2.5 Hz",
+       "value": 2.5174601078033447
+      },
+      {
+       "knob": 0.75,
+       "text": "5.6 Hz",
+       "value": 5.636845111846924
+      },
+      {
+       "knob": 1.0,
+       "text": "10.0 Hz",
+       "value": 10.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 9.989999771118164,
+     "weightMin": -9.989999771118164
+    }
+   }
+  },
+  "Compressor": {
+   "default": {
+    "data": {
+     "attack": {
+      "bias": 0.0010000000474974513,
+      "receives": [],
+      "starredName": null
+     },
+     "bypass": false,
+     "compression": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "output": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "release": {
+      "frequency": {
+       "bias": 0.10000000149011612,
+       "receives": [],
+       "starredName": null
+      },
+      "sync": false
+     }
+    },
+    "type": "Compressor"
+   },
+   "parameters": {
+    "data.attack": {
+     "default": 0.0010000000474974513,
+     "knobMax": 0.10000000149011612,
+     "knobMin": 1.9999999494757503e-05,
+     "label": "Attack",
+     "max": 0.10000000149011612,
+     "min": 1.9999999494757503e-05,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0ms",
+       "value": 1.9999999494757503e-05
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0ms",
+       "value": 0.025015000253915787
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0ms",
+       "value": 0.05001000314950943
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0ms",
+       "value": 0.07500500231981277
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0ms",
+       "value": 0.10000000149011612
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 0.09998000413179398,
+     "weightMin": -0.09998000413179398
+    },
+    "data.compression": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Compression",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.mix": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.output": {
+     "default": 1.0,
+     "knobMax": 15.848933219909668,
+     "knobMin": 0.06309572607278824,
+     "label": "Output",
+     "max": 15.848933219909668,
+     "min": 0.06309572607278824,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-24.0dB",
+       "value": 0.06309572607278824
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.25118863582611084
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0dB",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "12.0dB",
+       "value": 3.981071949005127
+      },
+      {
+       "knob": 1.0,
+       "text": "24.0dB",
+       "value": 15.848933219909668
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 15.785837173461914,
+     "weightMin": -15.785837173461914
+    },
+    "data.release.frequency": {
+     "default": 0.10000000149011612,
+     "knobMax": 1.0,
+     "knobMin": 0.0010000000474974513,
+     "label": "Release",
+     "max": 1.0,
+     "min": 0.0010000000474974513,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "1.0ms",
+       "value": 0.0010000000474974513
+      },
+      {
+       "knob": 0.25,
+       "text": "250.8ms",
+       "value": 0.25075000524520874
+      },
+      {
+       "knob": 0.5,
+       "text": "500.5ms",
+       "value": 0.5005000233650208
+      },
+      {
+       "knob": 0.75,
+       "text": "750.2ms",
+       "value": 0.750249981880188
+      },
+      {
+       "knob": 1.0,
+       "text": "1.00s",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 0.9990000128746033,
+     "weightMin": -0.9990000128746033
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.release.frequency": {
+       "default": 0.10000000149011612,
+       "knobMax": 24.0,
+       "knobMin": 0.0,
+       "label": "Release",
+       "max": 24.0,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "1/16.",
+         "value": 0.37557411193847656
+        },
+        {
+         "knob": 0.5,
+         "text": "1/2.",
+         "value": 3.000918388366699
+        },
+        {
+         "knob": 0.75,
+         "text": "10.13 b",
+         "value": 10.125802993774414
+        },
+        {
+         "knob": 1.0,
+         "text": "6/1",
+         "value": 24.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 24.0,
+       "weightMin": -24.0
+      }
+     },
+     "when": {
+      "data.release.sync": true
+     }
+    }
+   ]
+  },
+  "Delay": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "delayTime": {
+      "frequency": {
+       "bias": 0.5,
+       "receives": [],
+       "starredName": null
+      },
+      "sync": false
+     },
+     "feedback": {
+      "bias": 0.25,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 0.25,
+      "receives": [],
+      "starredName": null
+     },
+     "pingPong": false,
+     "reverse": false
+    },
+    "type": "Delay"
+   },
+   "parameters": {
+    "data.delayTime.frequency": {
+     "default": 0.5,
+     "knobMax": 4.0,
+     "knobMin": 0.0020000000949949026,
+     "label": "Delay Time",
+     "max": 4.0,
+     "min": 0.0020000000949949026,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "2.0ms",
+       "value": 0.0020000000949949026
+      },
+      {
+       "knob": 0.25,
+       "text": "1.00s",
+       "value": 1.0015000104904175
+      },
+      {
+       "knob": 0.5,
+       "text": "2.00s",
+       "value": 2.000999927520752
+      },
+      {
+       "knob": 0.75,
+       "text": "3.00s",
+       "value": 3.000499963760376
+      },
+      {
+       "knob": 1.0,
+       "text": "4.00s",
+       "value": 4.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 3.997999906539917,
+     "weightMin": -3.997999906539917
+    },
+    "data.feedback": {
+     "default": 0.25,
+     "knobMax": 2.0,
+     "knobMin": 0.0,
+     "label": "Feedback",
+     "max": 2.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "100.0%",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "150.0%",
+       "value": 1.5
+      },
+      {
+       "knob": 1.0,
+       "text": "200.0%",
+       "value": 2.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "data.mix": {
+     "default": 0.25,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.delayTime.frequency": {
+       "default": 0.5,
+       "knobMax": 24.0,
+       "knobMin": 0.0,
+       "label": "Delay Time",
+       "max": 24.0,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "1/16.",
+         "value": 0.37557411193847656
+        },
+        {
+         "knob": 0.5,
+         "text": "1/2.",
+         "value": 3.000918388366699
+        },
+        {
+         "knob": 0.75,
+         "text": "10.13 b",
+         "value": 10.125802993774414
+        },
+        {
+         "knob": 1.0,
+         "text": "6/1",
+         "value": 24.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 24.0,
+       "weightMin": -24.0
+      }
+     },
+     "when": {
+      "data.delayTime.sync": true
+     }
+    }
+   ]
+  },
+  "Distortion": {
+   "default": {
+    "data": {
+     "asymmetry": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "bypass": false,
+     "character": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "gain": {
+      "bias": 4.0,
+      "receives": [],
+      "starredName": null
+     },
+     "makeup": 0.5,
+     "mix": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Distortion"
+   },
+   "parameters": {
+    "data.asymmetry": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Asymmetry",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "data.character": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Character",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.gain": {
+     "default": 4.0,
+     "knobMax": 40.0,
+     "knobMin": 0.0,
+     "label": "Gain",
+     "max": 40.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "3.7",
+       "value": 3.6602540016174316
+      },
+      {
+       "knob": 0.5,
+       "text": "10.0",
+       "value": 10.0
+      },
+      {
+       "knob": 0.75,
+       "text": "21.0",
+       "value": 20.98076057434082
+      },
+      {
+       "knob": 1.0,
+       "text": "40.0",
+       "value": 40.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 40.0,
+     "weightMin": -40.0
+    },
+    "data.mix": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Equalizer": {
+   "default": {
+    "data": {
+     "band1_freq": {
+      "bias": 250.0,
+      "receives": [],
+      "starredName": null
+     },
+     "band1_gain": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "band1_q": {
+      "bias": 2.0,
+      "receives": [],
+      "starredName": null
+     },
+     "band2_freq": {
+      "bias": 1000.0,
+      "receives": [],
+      "starredName": null
+     },
+     "band2_gain": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "band2_q": {
+      "bias": 2.0,
+      "receives": [],
+      "starredName": null
+     },
+     "bypass": false
+    },
+    "type": "Equalizer"
+   },
+   "parameters": {
+    "data.band1_freq": {
+     "default": 250.0,
+     "knobMax": 20000.0,
+     "knobMin": 20.0,
+     "label": "Band1 Freq",
+     "max": 20000.0,
+     "min": 20.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "20.0 Hz",
+       "value": 20.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1276.2 Hz",
+       "value": 1276.2386474609375
+      },
+      {
+       "knob": 0.5,
+       "text": "5025.0 Hz",
+       "value": 5024.984375
+      },
+      {
+       "knob": 0.75,
+       "text": "11266.2 Hz",
+       "value": 11266.2392578125
+      },
+      {
+       "knob": 1.0,
+       "text": "20000.0 Hz",
+       "value": 20000.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 19980.0,
+     "weightMin": -19980.0
+    },
+    "data.band1_gain": {
+     "default": 1.0,
+     "knobMax": 15.848933219909668,
+     "knobMin": 0.06309572607278824,
+     "label": "Band1 Gain",
+     "max": 15.848933219909668,
+     "min": 0.06309572607278824,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-24.0dB",
+       "value": 0.06309572607278824
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.25118863582611084
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0dB",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "12.0dB",
+       "value": 3.981071949005127
+      },
+      {
+       "knob": 1.0,
+       "text": "24.0dB",
+       "value": 15.848933219909668
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 15.785837173461914,
+     "weightMin": -15.785837173461914
+    },
+    "data.band1_q": {
+     "default": 2.0,
+     "knobMax": 4.0,
+     "knobMin": 1.0,
+     "label": "Band1 Q",
+     "max": 4.0,
+     "min": 1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "1",
+       "value": 1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1.75",
+       "value": 1.75
+      },
+      {
+       "knob": 0.5,
+       "text": "2.50",
+       "value": 2.5
+      },
+      {
+       "knob": 0.75,
+       "text": "3.25",
+       "value": 3.25
+      },
+      {
+       "knob": 1.0,
+       "text": "4",
+       "value": 4.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 3.0,
+     "weightMin": -3.0
+    },
+    "data.band2_freq": {
+     "default": 1000.0,
+     "knobMax": 20000.0,
+     "knobMin": 20.0,
+     "label": "Band2 Freq",
+     "max": 20000.0,
+     "min": 20.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "20.0 Hz",
+       "value": 20.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1276.2 Hz",
+       "value": 1276.2386474609375
+      },
+      {
+       "knob": 0.5,
+       "text": "5025.0 Hz",
+       "value": 5024.984375
+      },
+      {
+       "knob": 0.75,
+       "text": "11266.2 Hz",
+       "value": 11266.2392578125
+      },
+      {
+       "knob": 1.0,
+       "text": "20000.0 Hz",
+       "value": 20000.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 19980.0,
+     "weightMin": -19980.0
+    },
+    "data.band2_gain": {
+     "default": 1.0,
+     "knobMax": 15.848933219909668,
+     "knobMin": 0.06309572607278824,
+     "label": "Band2 Gain",
+     "max": 15.848933219909668,
+     "min": 0.06309572607278824,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-24.0dB",
+       "value": 0.06309572607278824
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.25118863582611084
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0dB",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "12.0dB",
+       "value": 3.981071949005127
+      },
+      {
+       "knob": 1.0,
+       "text": "24.0dB",
+       "value": 15.848933219909668
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 15.785837173461914,
+     "weightMin": -15.785837173461914
+    },
+    "data.band2_q": {
+     "default": 2.0,
+     "knobMax": 4.0,
+     "knobMin": 1.0,
+     "label": "Band2 Q",
+     "max": 4.0,
+     "min": 1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "1",
+       "value": 1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1.75",
+       "value": 1.75
+      },
+      {
+       "knob": 0.5,
+       "text": "2.50",
+       "value": 2.5
+      },
+      {
+       "knob": 0.75,
+       "text": "3.25",
+       "value": 3.25
+      },
+      {
+       "knob": 1.0,
+       "text": "4",
+       "value": 4.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 3.0,
+     "weightMin": -3.0
+    }
+   }
+  },
+  "Filter": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "cutoff": {
+      "bias": 20000.0,
+      "receives": [],
+      "starredName": null
+     },
+     "kind": {
+      "data": [],
+      "tag": "FilterAudioFx::Kind::Ladder"
+     },
+     "resonance": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "type": {
+      "data": [],
+      "tag": "FilterAudioFx::Type::Lowpass"
+     }
+    },
+    "type": "Filter"
+   },
+   "parameters": {
+    "data.cutoff": {
+     "default": 20000.0,
+     "knobMax": 20000.0,
+     "knobMin": 0.10000000149011612,
+     "label": "Cutoff",
+     "max": 20000.0,
+     "min": 0.10000000149011612,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.1 Hz",
+       "value": 0.10000000149011612
+      },
+      {
+       "knob": 0.25,
+       "text": "1250.1 Hz",
+       "value": 1250.135009765625
+      },
+      {
+       "knob": 0.5,
+       "text": "5000.1 Hz",
+       "value": 5000.1298828125
+      },
+      {
+       "knob": 0.75,
+       "text": "11250.1 Hz",
+       "value": 11250.0849609375
+      },
+      {
+       "knob": 1.0,
+       "text": "20000.0 Hz",
+       "value": 20000.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 19999.900390625,
+     "weightMin": -19999.900390625
+    },
+    "data.resonance": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Res",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Flanger": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "depth": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "feedback": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "rate": {
+      "frequency": {
+       "bias": 0.5,
+       "receives": [],
+       "starredName": null
+      },
+      "sync": false
+     }
+    },
+    "type": "Flanger"
+   },
+   "parameters": {
+    "data.depth": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Depth",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.feedback": {
+     "default": 0.5,
+     "knobMax": 0.8999999761581421,
+     "knobMin": -0.8999999761581421,
+     "label": "Feedback",
+     "max": 0.8999999761581421,
+     "min": -0.8999999761581421,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-90.0%",
+       "value": -0.8999999761581421
+      },
+      {
+       "knob": 0.25,
+       "text": "-45.0%",
+       "value": -0.44999998807907104
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "45.0%",
+       "value": 0.44999992847442627
+      },
+      {
+       "knob": 1.0,
+       "text": "90.0%",
+       "value": 0.8999999761581421
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.7999999523162842,
+     "weightMin": -1.7999999523162842
+    },
+    "data.mix": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.rate.frequency": {
+     "default": 0.5,
+     "knobMax": 99.9997787475586,
+     "knobMin": 0.0,
+     "label": "Rate",
+     "max": 99.9997787475586,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "0.8 Hz (1.29s)",
+       "value": 0.7772408723831177
+      },
+      {
+       "knob": 0.5,
+       "text": "2.0 Hz",
+       "value": 2.0
+      },
+      {
+       "knob": 0.75,
+       "text": "5.1 Hz",
+       "value": 5.083059310913086
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0 Hz",
+       "value": 99.9997787475586
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 100.0,
+     "weightMin": -99.99999237060547
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.rate.frequency": {
+       "default": 0.5,
+       "knobMax": 8.0,
+       "knobMin": 0.0,
+       "label": "Rate",
+       "max": 8.0,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "2/1",
+         "value": 0.12597215175628662
+        },
+        {
+         "knob": 0.5,
+         "text": "1/4",
+         "value": 1.0015555620193481
+        },
+        {
+         "knob": 0.75,
+         "text": "3.38/b",
+         "value": 3.37636137008667
+        },
+        {
+         "knob": 1.0,
+         "text": "1/32",
+         "value": 8.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 8.0,
+       "weightMin": -8.0
+      }
+     },
+     "when": {
+      "data.rate.sync": true
+     }
+    }
+   ]
+  },
+  "Gain": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "gain": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Gain"
+   },
+   "parameters": {
+    "data.gain": {
+     "default": 1.0,
+     "knobMax": 15.848933219909668,
+     "knobMin": 0.06309572607278824,
+     "label": "Gain",
+     "max": 15.848933219909668,
+     "min": 0.06309572607278824,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-24.0dB",
+       "value": 0.06309572607278824
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.25118863582611084
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0dB",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "12.0dB",
+       "value": 3.981071949005127
+      },
+      {
+       "knob": 1.0,
+       "text": "24.0dB",
+       "value": 15.848933219909668
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 15.785837173461914,
+     "weightMin": -15.785837173461914
+    }
+   }
+  },
+  "Limiter": {
+   "default": {
+    "data": {
+     "attack": {
+      "bias": 0.0010000000474974513,
+      "receives": [],
+      "starredName": null
+     },
+     "bypass": false,
+     "chLink": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "clip": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "release": {
+      "bias": 0.800000011920929,
+      "receives": [],
+      "starredName": null
+     },
+     "threshold": {
+      "bias": 0.8912510275840759,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Limiter"
+   },
+   "parameters": {
+    "data.attack": {
+     "default": 0.0010000000474974513,
+     "knobMax": 5.0,
+     "knobMin": 0.0010000000474974513,
+     "label": "Attack",
+     "max": 5.0,
+     "min": 0.0010000000474974513,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "1.0ms",
+       "value": 0.0010000000474974513
+      },
+      {
+       "knob": 0.25,
+       "text": "1.25s",
+       "value": 1.2507500648498535
+      },
+      {
+       "knob": 0.5,
+       "text": "2.50s",
+       "value": 2.500499963760376
+      },
+      {
+       "knob": 0.75,
+       "text": "3.75s",
+       "value": 3.7502498626708984
+      },
+      {
+       "knob": 1.0,
+       "text": "5.00s",
+       "value": 5.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 4.999000072479248,
+     "weightMin": -4.999000072479248
+    },
+    "data.chLink": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Stereo Link",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "Dual Mono",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "0.25",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "0.50",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "0.75",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "Link",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.clip": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Clip",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "Off",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "0.25",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "0.50",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "0.75",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "Protect",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.release": {
+     "default": 0.800000011920929,
+     "knobMax": 5.0,
+     "knobMin": 0.0010000000474974513,
+     "label": "Release",
+     "max": 5.0,
+     "min": 0.0010000000474974513,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "1.0ms",
+       "value": 0.0010000000474974513
+      },
+      {
+       "knob": 0.25,
+       "text": "1.25s",
+       "value": 1.2507500648498535
+      },
+      {
+       "knob": 0.5,
+       "text": "2.50s",
+       "value": 2.500499963760376
+      },
+      {
+       "knob": 0.75,
+       "text": "3.75s",
+       "value": 3.7502498626708984
+      },
+      {
+       "knob": 1.0,
+       "text": "5.00s",
+       "value": 5.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 4.999000072479248,
+     "weightMin": -4.999000072479248
+    },
+    "data.threshold": {
+     "default": 0.8912510275840759,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Threshold",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-inf dB",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.2508922517299652
+      },
+      {
+       "knob": 0.5,
+       "text": "-6.0dB",
+       "value": 0.5011854767799377
+      },
+      {
+       "knob": 0.75,
+       "text": "-2.5dB",
+       "value": 0.7508922815322876
+      },
+      {
+       "knob": 1.0,
+       "text": "0.0dB",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Phaser": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "depth": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "feedback": {
+      "bias": 0.0010000000474974513,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "rate": {
+      "bias": 0.20000000298023224,
+      "receives": [],
+      "starredName": null
+     },
+     "spread": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Phaser"
+   },
+   "parameters": {
+    "data.depth": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Depth",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.feedback": {
+     "default": 0.0010000000474974513,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Feedback",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.mix": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.rate": {
+     "default": 0.20000000298023224,
+     "knobMax": 10.0,
+     "knobMin": 0.009999999776482582,
+     "label": "Rate",
+     "max": 10.0,
+     "min": 0.009999999776482582,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.009999999776482582
+      },
+      {
+       "knob": 0.25,
+       "text": "0.6 Hz",
+       "value": 0.6418450474739075
+      },
+      {
+       "knob": 0.5,
+       "text": "2.5 Hz",
+       "value": 2.5174601078033447
+      },
+      {
+       "knob": 0.75,
+       "text": "5.6 Hz",
+       "value": 5.636845111846924
+      },
+      {
+       "knob": 1.0,
+       "text": "10.0 Hz",
+       "value": 10.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 9.989999771118164,
+     "weightMin": -9.989999771118164
+    },
+    "data.spread": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Stereo Spread",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Reverb": {
+   "default": {
+    "data": {
+     "Decay": {
+      "bias": 0.2370000034570694,
+      "receives": [],
+      "starredName": null
+     },
+     "Density": 12.0,
+     "Diffusion": 4.0,
+     "High Cut": {
+      "bias": 2040.0,
+      "receives": [],
+      "starredName": null
+     },
+     "Low Cut": {
+      "bias": 339.0,
+      "receives": [],
+      "starredName": null
+     },
+     "Mix": {
+      "bias": 0.375,
+      "receives": [],
+      "starredName": null
+     },
+     "Mod Amount": {
+      "bias": 0.2720000147819519,
+      "receives": [],
+      "starredName": null
+     },
+     "Mod Rate": {
+      "bias": 0.2290000021457672,
+      "receives": [],
+      "starredName": null
+     },
+     "Pre-delay": 0.13899999856948853,
+     "bypass": false
+    },
+    "type": "Reverb"
+   },
+   "parameters": {
+    "data.Decay": {
+     "default": 0.2370000034570694,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Decay",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "data.High Cut": {
+     "default": 2040.0,
+     "knobMax": 22050.0,
+     "knobMin": 400.0,
+     "label": "High Cut",
+     "max": 22050.0,
+     "min": 400.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "400.0 Hz",
+       "value": 400.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1897.8 Hz",
+       "value": 1897.783203125
+      },
+      {
+       "knob": 0.5,
+       "text": "6005.4 Hz",
+       "value": 6005.37841796875
+      },
+      {
+       "knob": 0.75,
+       "text": "12722.8 Hz",
+       "value": 12722.783203125
+      },
+      {
+       "knob": 1.0,
+       "text": "22050.0 Hz",
+       "value": 22050.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 21650.0,
+     "weightMin": -21650.0
+    },
+    "data.Low Cut": {
+     "default": 339.0,
+     "knobMax": 980.0,
+     "knobMin": 20.0,
+     "label": "Low Cut",
+     "max": 980.0,
+     "min": 20.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "20.0 Hz",
+       "value": 20.0
+      },
+      {
+       "knob": 0.25,
+       "text": "87.2 Hz",
+       "value": 87.20345306396484
+      },
+      {
+       "knob": 0.5,
+       "text": "269.6 Hz",
+       "value": 269.6046142578125
+      },
+      {
+       "knob": 0.75,
+       "text": "567.2 Hz",
+       "value": 567.2034301757812
+      },
+      {
+       "knob": 1.0,
+       "text": "980.0 Hz",
+       "value": 980.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 960.0,
+     "weightMin": -960.0
+    },
+    "data.Mix": {
+     "default": 0.375,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.Mod Amount": {
+     "default": 0.2720000147819519,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mod Amount",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.Mod Rate": {
+     "default": 0.2290000021457672,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mod Rate",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "RingModulator": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "freq": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "RingModulator"
+   },
+   "parameters": {
+    "data.freq": {
+     "default": 0.0,
+     "knobMax": 8000.0,
+     "knobMin": 0.0,
+     "label": "Frequency",
+     "max": 8000.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "500.0 Hz",
+       "value": 500.0038757324219
+      },
+      {
+       "knob": 0.5,
+       "text": "2000.0 Hz",
+       "value": 2000.0054931640625
+      },
+      {
+       "knob": 0.75,
+       "text": "4500.0 Hz",
+       "value": 4500.00439453125
+      },
+      {
+       "knob": 1.0,
+       "text": "8000.0 Hz",
+       "value": 8000.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 8000.0,
+     "weightMin": -8000.0
+    },
+    "data.mix": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  }
+ },
+ "blocks": {
+  "AdditiveSample": {
+   "category": "Generator",
+   "default": {
+    "data": {
+     "algorithmParams": {
+      "ampFloor": -60.0,
+      "analysisFreq": 20.0,
+      "freqDrift": 0.5,
+      "fundamental": null,
+      "hopSamples": 128,
+      "partialSeparationHz": 50.0
+     },
+     "file": null,
+     "loop": false,
+     "loopLength": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "loopStart": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "normalize": {
+      "data": [],
+      "tag": "NormalizationMode::Post"
+     },
+     "startSlice": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "AdditiveSample"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {
+    "data.loopLength": {
+     "default": 1.0,
+     "knobMax": 60.0,
+     "knobMin": 0.0,
+     "label": "Loop Length",
+     "max": 60.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "15.00s",
+       "value": 15.0
+      },
+      {
+       "knob": 0.5,
+       "text": "30.00s",
+       "value": 30.0
+      },
+      {
+       "knob": 0.75,
+       "text": "45.00s",
+       "value": 45.0
+      },
+      {
+       "knob": 1.0,
+       "text": "60.00s",
+       "value": 60.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 60.0,
+     "weightMin": -60.0
+    },
+    "data.loopStart": {
+     "default": 0.0,
+     "knobMax": 60.0,
+     "knobMin": 0.0,
+     "label": "Loop Start",
+     "max": 60.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "15.00s",
+       "value": 15.0
+      },
+      {
+       "knob": 0.5,
+       "text": "30.00s",
+       "value": 30.0
+      },
+      {
+       "knob": 0.75,
+       "text": "45.00s",
+       "value": 45.0
+      },
+      {
+       "knob": 1.0,
+       "text": "60.00s",
+       "value": 60.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 60.0,
+     "weightMin": -60.0
+    },
+    "data.startSlice": {
+     "default": 0.0,
+     "knobMax": 60.0,
+     "knobMin": 0.0,
+     "label": "Start",
+     "max": 60.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "15.00s",
+       "value": 15.0
+      },
+      {
+       "knob": 0.5,
+       "text": "30.00s",
+       "value": 30.0
+      },
+      {
+       "knob": 0.75,
+       "text": "45.00s",
+       "value": 45.0
+      },
+      {
+       "knob": 1.0,
+       "text": "60.00s",
+       "value": 60.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 60.0,
+     "weightMin": -60.0
+    }
+   }
+  },
+  "AmpMod": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Gain",
+        {
+         "bias": 1.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "AmpMod"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Gain}": {
+     "default": 1.0,
+     "knobMax": 4.0,
+     "knobMin": 0.0,
+     "label": "Gain",
+     "max": 4.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "36.6%",
+       "value": 0.3660253882408142
+      },
+      {
+       "knob": 0.5,
+       "text": "100.0%",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "209.8%",
+       "value": 2.098076105117798
+      },
+      {
+       "knob": 1.0,
+       "text": "400.0%",
+       "value": 4.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 4.0,
+     "weightMin": -4.0
+    }
+   }
+  },
+  "BasicOscillator": {
+   "category": "Generator",
+   "default": {
+    "data": {
+     "balance": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "brightness": {
+      "bias": 0.25,
+      "receives": [],
+      "starredName": null
+     },
+     "fullSpectrum": false,
+     "sharpness": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "BasicOscillator"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {
+    "data.balance": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Balance",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "data.brightness": {
+     "default": 0.25,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Brightness",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.sharpness": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Sharpness",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Comment": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": []
+     },
+     "text": ""
+    },
+    "type": "Comment"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {}
+  },
+  "Compress": {
+   "category": "Experimental",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Attack",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Release",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Lo Thresh",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Hi Thresh",
+        {
+         "bias": 1.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "Compress"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Attack}": {
+     "default": 0.0,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Attack",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "data.parameters.params{Hi Thresh}": {
+     "default": 1.0,
+     "knobMax": 10.000000953674316,
+     "knobMin": 0.0,
+     "label": "Hi Thresh",
+     "max": 10.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-inf dB",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.2500000298023224
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0dB",
+       "value": 1.0000001192092896
+      },
+      {
+       "knob": 0.75,
+       "text": "10.2dB",
+       "value": 3.250000238418579
+      },
+      {
+       "knob": 1.0,
+       "text": "20.0dB",
+       "value": 10.000000953674316
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 10.000000953674316,
+     "weightMin": -10.000000953674316
+    },
+    "data.parameters.params{Lo Thresh}": {
+     "default": 0.0,
+     "knobMax": 10.000000953674316,
+     "knobMin": 0.0,
+     "label": "Lo Thresh",
+     "max": 10.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-inf dB",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.2500000298023224
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0dB",
+       "value": 1.0000001192092896
+      },
+      {
+       "knob": 0.75,
+       "text": "10.2dB",
+       "value": 3.250000238418579
+      },
+      {
+       "knob": 1.0,
+       "text": "20.0dB",
+       "value": 10.000000953674316
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 10.000000953674316,
+     "weightMin": -10.000000953674316
+    },
+    "data.parameters.params{Release}": {
+     "default": 0.0,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Release",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    }
+   }
+  },
+  "Deresonate": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": []
+     }
+    },
+    "type": "Deresonate"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {}
+  },
+  "Distortion": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Amount",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "Distortion"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Amount}": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Amount",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "DrawSpectrum": {
+   "category": "Generator",
+   "default": {
+    "data": {
+     "spectrum": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "type": "DrawSpectrum"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {}
+  },
+  "Filter": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "altitude": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "cutoff": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "keyTrack": true,
+     "mix": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "resonance": {
+      "bias": 0.7070000171661377,
+      "receives": [],
+      "starredName": null
+     },
+     "width": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Filter"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.altitude": {
+     "default": 0.0,
+     "knobMax": 2.0,
+     "knobMin": 0.0,
+     "label": "Altitude",
+     "max": 2.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "0.5",
+       "value": 0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "1.0",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "1.5",
+       "value": 1.5
+      },
+      {
+       "knob": 1.0,
+       "text": "2.0",
+       "value": 2.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "data.cutoff": {
+     "default": 0.5,
+     "knobMax": 9.0,
+     "knobMin": 0.0,
+     "label": "Cutoff",
+     "max": 9.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 oct",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "2.2 oct",
+       "value": 2.25
+      },
+      {
+       "knob": 0.5,
+       "text": "4.5 oct",
+       "value": 4.5
+      },
+      {
+       "knob": 0.75,
+       "text": "6.8 oct",
+       "value": 6.75
+      },
+      {
+       "knob": 1.0,
+       "text": "9.0 oct",
+       "value": 9.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 9.0,
+     "weightMin": -9.0
+    },
+    "data.mix": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "data.resonance": {
+     "default": 0.7070000171661377,
+     "knobMax": 10.000000953674316,
+     "knobMin": 0.10000000149011612,
+     "label": "Resonance",
+     "max": 10.0,
+     "min": 0.10000000149011612,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.10",
+       "value": 0.10000000149011612
+      },
+      {
+       "knob": 0.25,
+       "text": "0.35",
+       "value": 0.3475000262260437
+      },
+      {
+       "knob": 0.5,
+       "text": "1.09",
+       "value": 1.090000033378601
+      },
+      {
+       "knob": 0.75,
+       "text": "3.32",
+       "value": 3.317499876022339
+      },
+      {
+       "knob": 1.0,
+       "text": "10.00",
+       "value": 10.000000953674316
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 9.899999618530273,
+     "weightMin": -9.90000057220459
+    },
+    "data.width": {
+     "default": 1.0,
+     "knobMax": 10.0,
+     "knobMin": 0.10000000149011612,
+     "label": "Width",
+     "max": 10.0,
+     "min": 0.10000000149011612,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "10.0%",
+       "value": 0.10000000149011612
+      },
+      {
+       "knob": 0.25,
+       "text": "257.5%",
+       "value": 2.5749998092651367
+      },
+      {
+       "knob": 0.5,
+       "text": "505.0%",
+       "value": 5.049999713897705
+      },
+      {
+       "knob": 0.75,
+       "text": "752.5%",
+       "value": 7.524999618530273
+      },
+      {
+       "knob": 1.0,
+       "text": "1000.0%",
+       "value": 10.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 9.899999618530273,
+     "weightMin": -9.899999618530273
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.cutoff": {
+       "default": 0.5,
+       "knobMax": 9.0,
+       "knobMin": 0.0,
+       "label": "Cutoff",
+       "max": 9.0,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "27.5 Hz",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "130.8 Hz",
+         "value": 2.25
+        },
+        {
+         "knob": 0.5,
+         "text": "622.3 Hz",
+         "value": 4.5
+        },
+        {
+         "knob": 0.75,
+         "text": "2960.0 Hz",
+         "value": 6.75
+        },
+        {
+         "knob": 1.0,
+         "text": "14080.0 Hz",
+         "value": 9.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 9.0,
+       "weightMin": -9.0
+      }
+     },
+     "when": {
+      "data.keyTrack": false
+     }
+    }
+   ]
+  },
+  "Formula": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "amplitudeExpression": {
+      "text": "1/h**2"
+     },
+     "frequencyExpression": {
+      "text": "h*fund"
+     },
+     "parameters": {
+      "params": []
+     }
+    },
+    "type": "Formula"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {}
+  },
+  "FormulaFx": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "amplitudeExpression": {
+      "text": "amp"
+     },
+     "frequencyExpression": {
+      "text": "freq"
+     },
+     "parameters": {
+      "params": []
+     }
+    },
+    "type": "FormulaFx"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {}
+  },
+  "HarmonicDetune": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Fast Seed",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Slow Seed",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Detune",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "HarmonicDetune"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Detune}": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Detune",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.parameters.params{Fast Seed}": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Fast Seed",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.parameters.params{Slow Seed}": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Slow Seed",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Mixer": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "channels": [
+      {
+       "id": "ch1",
+       "level": {
+        "bias": 1.0,
+        "receives": [],
+        "starredName": null
+       },
+       "pan": {
+        "bias": 0.0,
+        "receives": [],
+        "starredName": null
+       }
+      },
+      {
+       "id": "ch2",
+       "level": {
+        "bias": 1.0,
+        "receives": [],
+        "starredName": null
+       },
+       "pan": {
+        "bias": 0.0,
+        "receives": [],
+        "starredName": null
+       }
+      }
+     ],
+     "nextChannelId": 3
+    },
+    "type": "Mixer"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {
+    "data.channels[*].level": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.channels[*].pan": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    }
+   }
+  },
+  "Noisify": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Bandwidth",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "Noisify"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Bandwidth}": {
+     "default": 0.0,
+     "knobMax": 200.0,
+     "knobMin": 0.0,
+     "label": "Bandwidth",
+     "max": 200.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "12.5 Hz",
+       "value": 12.503750801086426
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0 Hz",
+       "value": 50.0050048828125
+      },
+      {
+       "knob": 0.75,
+       "text": "112.5 Hz",
+       "value": 112.50374603271484
+      },
+      {
+       "knob": 1.0,
+       "text": "200.0 Hz",
+       "value": 200.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 200.0,
+     "weightMin": -200.0
+    }
+   }
+  },
+  "Reduce": {
+   "category": "Experimental",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Threshold",
+        {
+         "bias": 0.0010000000474974513,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "Reduce"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Threshold}": {
+     "default": 0.0010000000474974513,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Threshold",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-inf dB",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-12.0dB",
+       "value": 0.2508922517299652
+      },
+      {
+       "knob": 0.5,
+       "text": "-6.0dB",
+       "value": 0.5011854767799377
+      },
+      {
+       "knob": 0.75,
+       "text": "-2.5dB",
+       "value": 0.7508922815322876
+      },
+      {
+       "knob": 1.0,
+       "text": "0.0dB",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Resonator": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Input Gain",
+        {
+         "bias": 1.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Exciter Gain",
+        {
+         "bias": 1.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Feedback",
+        {
+         "bias": 0.5,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Rate",
+        {
+         "bias": 1.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "Resonator"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Exciter Gain}": {
+     "default": 1.0,
+     "knobMax": 4.0,
+     "knobMin": 0.0,
+     "label": "Exciter Gain",
+     "max": 4.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "36.6%",
+       "value": 0.3660253882408142
+      },
+      {
+       "knob": 0.5,
+       "text": "100.0%",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "209.8%",
+       "value": 2.098076105117798
+      },
+      {
+       "knob": 1.0,
+       "text": "400.0%",
+       "value": 4.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 4.0,
+     "weightMin": -4.0
+    },
+    "data.parameters.params{Feedback}": {
+     "default": 0.5,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Feedback",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "0.41",
+       "value": 0.4142135679721832
+      },
+      {
+       "knob": 0.5,
+       "text": "1.00",
+       "value": 1.0
+      },
+      {
+       "knob": 0.75,
+       "text": "2.41",
+       "value": 2.4142136573791504
+      },
+      {
+       "knob": 1.0,
+       "text": "+inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "data.parameters.params{Input Gain}": {
+     "default": 1.0,
+     "knobMax": 10.0,
+     "knobMin": 0.0,
+     "label": "Input Gain",
+     "max": 10.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "66.7%",
+       "value": 0.6666666865348816
+      },
+      {
+       "knob": 0.5,
+       "text": "200.0%",
+       "value": 2.000000238418579
+      },
+      {
+       "knob": 0.75,
+       "text": "466.7%",
+       "value": 4.6666669845581055
+      },
+      {
+       "knob": 1.0,
+       "text": "1000.0%",
+       "value": 10.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 10.0,
+     "weightMin": -10.0
+    },
+    "data.parameters.params{Rate}": {
+     "default": 1.0,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Rate",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    }
+   }
+  },
+  "Route": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": []
+     }
+    },
+    "type": "Route"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {}
+  },
+  "ShapingOscillator": {
+   "category": "Generator",
+   "default": {
+    "data": {
+     "brightness": {
+      "bias": 0.25,
+      "receives": [],
+      "starredName": null
+     },
+     "cycleFreq": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "cyclePos": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "fullSpectrum": false,
+     "sharpness": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "ShapingOscillator"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {
+    "data.brightness": {
+     "default": 0.25,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Brightness",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.cycleFreq": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0010000000474974513,
+     "label": "Cycle Freq",
+     "max": 1.0,
+     "min": 0.0010000000474974513,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.1%",
+       "value": 0.0010000000474974513
+      },
+      {
+       "knob": 0.25,
+       "text": "25.1%",
+       "value": 0.25075000524520874
+      },
+      {
+       "knob": 0.5,
+       "text": "50.1%",
+       "value": 0.5005000233650208
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.750249981880188
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 0.9990000128746033,
+     "weightMin": -0.9990000128746033
+    },
+    "data.cyclePos": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Cycle Pos",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.sharpness": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Sharpness",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "SidechainFilter": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Mix",
+        {
+         "bias": 1.0,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Gain",
+        {
+         "bias": 4.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "SidechainFilter"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Gain}": {
+     "default": 4.0,
+     "knobMax": 20.0,
+     "knobMin": 0.0,
+     "label": "Gain",
+     "max": 20.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1.3",
+       "value": 1.3333333730697632
+      },
+      {
+       "knob": 0.5,
+       "text": "4.0",
+       "value": 4.000000476837158
+      },
+      {
+       "knob": 0.75,
+       "text": "9.3",
+       "value": 9.333333969116211
+      },
+      {
+       "knob": 1.0,
+       "text": "20.0",
+       "value": 20.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 20.0,
+     "weightMin": -20.0
+    },
+    "data.parameters.params{Mix}": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    }
+   }
+  },
+  "StretchTune": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Amount",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "StretchTune"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Amount}": {
+     "default": 0.0,
+     "knobMax": 24.0,
+     "knobMin": -12.0,
+     "label": "Amount",
+     "max": 24.0,
+     "min": -12.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-12s",
+       "value": -12.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-3s",
+       "value": -3.0
+      },
+      {
+       "knob": 0.5,
+       "text": "+6s",
+       "value": 6.0
+      },
+      {
+       "knob": 0.75,
+       "text": "+15s",
+       "value": 15.0
+      },
+      {
+       "knob": 1.0,
+       "text": "+24s",
+       "value": 24.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 36.0,
+     "weightMin": -36.0
+    }
+   }
+  },
+  "Transpose": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Shift",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "Transpose"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Shift}": {
+     "default": 0.0,
+     "knobMax": 36.0,
+     "knobMin": -36.0,
+     "label": "Shift",
+     "max": 36.0,
+     "min": -36.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-36s",
+       "value": -36.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-3s 60c",
+       "value": -3.6000022888183594
+      },
+      {
+       "knob": 0.5,
+       "text": "0s",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "+3s 60c",
+       "value": 3.6000022888183594
+      },
+      {
+       "knob": 1.0,
+       "text": "+36s",
+       "value": 36.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 72.0,
+     "weightMin": -72.0
+    }
+   }
+  },
+  "Unison": {
+   "category": "Effect",
+   "default": {
+    "data": {
+     "detune": {
+      "bias": 0.10000000149011612,
+      "receives": [],
+      "starredName": null
+     },
+     "entropy": {
+      "bias": 0.25,
+      "receives": [],
+      "starredName": null
+     },
+     "mix": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     },
+     "numVoices": 4,
+     "phaseAlign": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "spread": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Unison"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.detune": {
+     "default": 0.10000000149011612,
+     "knobMax": 12.0,
+     "knobMin": 0.0,
+     "label": "Detune",
+     "max": 12.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0c",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "39c",
+       "value": 0.38834819197654724
+      },
+      {
+       "knob": 0.5,
+       "text": "144c",
+       "value": 1.440000057220459
+      },
+      {
+       "knob": 0.75,
+       "text": "429c",
+       "value": 4.287886619567871
+      },
+      {
+       "knob": 1.0,
+       "text": "1200c",
+       "value": 12.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 12.0,
+     "weightMin": -12.0
+    },
+    "data.entropy": {
+     "default": 0.25,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Entropy",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.mix": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.phaseAlign": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Phase Align",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.spread": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Spread",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "WaterfallGlide": {
+   "category": "Experimental",
+   "default": {
+    "data": {
+     "parameters": {
+      "params": [
+       [
+        "Time",
+        {
+         "bias": 0.10000000149011612,
+         "receives": [],
+         "starredName": null
+        }
+       ],
+       [
+        "Ramp",
+        {
+         "bias": 0.0,
+         "receives": [],
+         "starredName": null
+        }
+       ]
+      ]
+     }
+    },
+    "type": "WaterfallGlide"
+   },
+   "effect": true,
+   "generator": false,
+   "parameters": {
+    "data.parameters.params{Ramp}": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Ramp",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "x0.50 /oct",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "x0.71 /oct",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "x1.00 /oct",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "x1.41 /oct",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "x2.00 /oct",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "data.parameters.params{Time}": {
+     "default": 0.10000000149011612,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Time",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    }
+   }
+  },
+  "WaveTable": {
+   "category": "Generator",
+   "default": {
+    "data": {
+     "file": null,
+     "position": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "WaveTable"
+   },
+   "effect": false,
+   "generator": true,
+   "parameters": {
+    "data.position": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Position",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  }
+ },
+ "midiFx": {
+  "Arpeggiator": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "continuity": false,
+     "pattern": "asPlayed",
+     "speed": {
+      "frequency": {
+       "bias": 4.0,
+       "receives": [],
+       "starredName": null
+      },
+      "sync": true
+     },
+     "swing": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "Arpeggiator"
+   },
+   "parameters": {
+    "data.speed.frequency": {
+     "default": 4.0,
+     "knobMax": 8.0,
+     "knobMin": 0.0,
+     "label": "Speed",
+     "max": 8.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "2/1",
+       "value": 0.12597215175628662
+      },
+      {
+       "knob": 0.5,
+       "text": "1/4",
+       "value": 1.0015555620193481
+      },
+      {
+       "knob": 0.75,
+       "text": "3.38/b",
+       "value": 3.37636137008667
+      },
+      {
+       "knob": 1.0,
+       "text": "1/32",
+       "value": 8.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 8.0,
+     "weightMin": -8.0
+    },
+    "data.swing": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -0.9999999403953552,
+     "label": "Swing",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -0.9999999403953552
+      },
+      {
+       "knob": 0.25,
+       "text": "-18.0%",
+       "value": -0.18000000715255737
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "18.0%",
+       "value": 0.18000006675720215
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -1.9999998807907104
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.speed.frequency": {
+       "default": 4.0,
+       "knobMax": 99.9997787475586,
+       "knobMin": 0.0,
+       "label": "Speed",
+       "max": 99.9997787475586,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0.0 Hz",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "0.8 Hz (1.29s)",
+         "value": 0.7772408723831177
+        },
+        {
+         "knob": 0.5,
+         "text": "2.0 Hz",
+         "value": 2.0
+        },
+        {
+         "knob": 0.75,
+         "text": "5.1 Hz",
+         "value": 5.083059310913086
+        },
+        {
+         "knob": 1.0,
+         "text": "100.0 Hz",
+         "value": 99.9997787475586
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 100.0,
+       "weightMin": -99.99999237060547
+      }
+     },
+     "when": {
+      "data.speed.sync": false
+     }
+    }
+   ]
+  },
+  "DriftTune": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "graceWindow": {
+      "bias": 1.0,
+      "receives": [],
+      "starredName": null
+     },
+     "simplicity": 5,
+     "smoothing": {
+      "bias": 0.5,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "type": "DriftTune"
+   },
+   "parameters": {
+    "data.graceWindow": {
+     "default": 1.0,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Grace Window",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "data.smoothing": {
+     "default": 0.5,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Smoothing",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    }
+   }
+  },
+  "Glide": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "glideRange": {
+      "bias": 12.0,
+      "receives": [],
+      "starredName": null
+     },
+     "graceWindow": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "smoothing": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "targetMode": {
+      "data": [],
+      "tag": "Glide::TargetMode::Newest"
+     }
+    },
+    "type": "Glide"
+   },
+   "parameters": {
+    "data.glideRange": {
+     "default": 12.0,
+     "knobMax": 36.0,
+     "knobMin": 0.0,
+     "label": "Glide Range",
+     "max": 36.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "9",
+       "value": 9.0
+      },
+      {
+       "knob": 0.5,
+       "text": "18",
+       "value": 18.0
+      },
+      {
+       "knob": 0.75,
+       "text": "27",
+       "value": 27.0
+      },
+      {
+       "knob": 1.0,
+       "text": "36",
+       "value": 36.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 36.0,
+     "weightMin": -36.0
+    },
+    "data.graceWindow": {
+     "default": 0.0,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Grace Window",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "data.smoothing": {
+     "default": 0.0,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Smoothing",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    }
+   }
+  },
+  "Latch": {
+   "default": {
+    "data": {
+     "bypass": false
+    },
+    "type": "Latch"
+   },
+   "parameters": {}
+  },
+  "NoteContinuity": {
+   "default": {
+    "data": {
+     "bypass": false
+    },
+    "type": "NoteContinuity"
+   },
+   "parameters": {}
+  },
+  "Pedals": {
+   "default": {
+    "data": {
+     "bypass": false,
+     "sostenutoCc": 66,
+     "sustainCc": 64
+    },
+    "type": "Pedals"
+   },
+   "parameters": {}
+  },
+  "ToMonophonic": {
+   "default": {
+    "data": {
+     "bypass": false
+    },
+    "type": "ToMonophonic"
+   },
+   "parameters": {}
+  },
+  "Tuning": {
+   "default": {
+    "data": {
+     "a4": 440.0,
+     "bypass": false,
+     "tuning": {
+      "data": [],
+      "tag": "TuningConfiguration::Standard"
+     }
+    },
+    "type": "Tuning"
+   },
+   "parameters": {}
+  }
+ },
+ "modulatorEffects": {
+  "Aggregate": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "aggregation": {
+       "data": [],
+       "tag": "Aggregation::Max"
+      }
+     },
+     "tag": "ModulatorEffect::Aggregate"
+    }
+   },
+   "parameters": {}
+  },
+  "Approach": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "decrease": {
+       "bias": 0.10000000149011612,
+       "receives": [],
+       "starredName": null
+      },
+      "increase": {
+       "bias": 0.10000000149011612,
+       "receives": [],
+       "starredName": null
+      },
+      "initial": {
+       "bias": 0.0,
+       "receives": [],
+       "starredName": null
+      }
+     },
+     "tag": "ModulatorEffect::Approach"
+    }
+   },
+   "parameters": {
+    "source.data.decrease": {
+     "default": 0.10000000149011612,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Decrease",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "source.data.increase": {
+     "default": 0.10000000149011612,
+     "knobMax": "inf",
+     "knobMin": 0.0,
+     "label": "Increase",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "103.1ms",
+       "value": 0.10309267789125443
+      },
+      {
+       "knob": 0.5,
+       "text": "309.3ms",
+       "value": 0.30927804112434387
+      },
+      {
+       "knob": 0.75,
+       "text": "927.8ms",
+       "value": 0.927834153175354
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "source.data.initial": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Initial",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    }
+   }
+  },
+  "Curve": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "begin": {
+       "bias": 0.0,
+       "receives": [],
+       "starredName": null
+      },
+      "curve": {
+       "bias": 0.5,
+       "receives": [],
+       "starredName": null
+      },
+      "end": {
+       "bias": 1.0,
+       "receives": [],
+       "starredName": null
+      }
+     },
+     "tag": "ModulatorEffect::Curve"
+    }
+   },
+   "parameters": {
+    "source.data.begin": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "Begin",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    },
+    "source.data.curve": {
+     "default": 0.5,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Curve",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "source.data.end": {
+     "default": 1.0,
+     "knobMax": 1.0,
+     "knobMin": -1.0,
+     "label": "End",
+     "max": 1.0,
+     "min": -1.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-100.0%",
+       "value": -1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "-50.0%",
+       "value": -0.5
+      },
+      {
+       "knob": 0.5,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 2.0,
+     "weightMin": -2.0
+    }
+   }
+  },
+  "Delay": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "delayTime": {
+       "frequency": {
+        "bias": 1.0,
+        "receives": [],
+        "starredName": null
+       },
+       "sync": true
+      },
+      "feedback": {
+       "bias": 0.25,
+       "receives": [],
+       "starredName": null
+      },
+      "mix": {
+       "bias": 0.25,
+       "receives": [],
+       "starredName": null
+      }
+     },
+     "tag": "ModulatorEffect::Delay"
+    }
+   },
+   "parameters": {
+    "source.data.delayTime.frequency": {
+     "default": 1.0,
+     "knobMax": 24.0,
+     "knobMin": 0.0,
+     "label": "Delay Time",
+     "max": 24.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "1/16.",
+       "value": 0.37557411193847656
+      },
+      {
+       "knob": 0.5,
+       "text": "1/2.",
+       "value": 3.000918388366699
+      },
+      {
+       "knob": 0.75,
+       "text": "10.13 b",
+       "value": 10.125802993774414
+      },
+      {
+       "knob": 1.0,
+       "text": "6/1",
+       "value": 24.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 24.0,
+     "weightMin": -24.0
+    },
+    "source.data.feedback": {
+     "default": 0.25,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Feedback",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "source.data.mix": {
+     "default": 0.25,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Mix",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "source.data.delayTime.frequency": {
+       "default": 1.0,
+       "knobMax": 3.0,
+       "knobMin": 0.0020000000949949026,
+       "label": "Delay Time",
+       "max": 3.0,
+       "min": 0.0020000000949949026,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "2.0ms",
+         "value": 0.0020000000949949026
+        },
+        {
+         "knob": 0.25,
+         "text": "751.5ms",
+         "value": 0.7514999508857727
+        },
+        {
+         "knob": 0.5,
+         "text": "1.50s",
+         "value": 1.500999927520752
+        },
+        {
+         "knob": 0.75,
+         "text": "2.25s",
+         "value": 2.250499963760376
+        },
+        {
+         "knob": 1.0,
+         "text": "3.00s",
+         "value": 3.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 2.997999906539917,
+       "weightMin": -2.997999906539917
+      }
+     },
+     "when": {
+      "source.data.delayTime.sync": false
+     }
+    }
+   ]
+  },
+  "Derivative": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "absolute": true,
+      "scale": {
+       "bias": 1.0,
+       "receives": [],
+       "starredName": null
+      },
+      "smoothing": {
+       "bias": 0.75,
+       "receives": [],
+       "starredName": null
+      }
+     },
+     "tag": "ModulatorEffect::Derivative"
+    }
+   },
+   "parameters": {
+    "source.data.scale": {
+     "default": 1.0,
+     "knobMax": "inf",
+     "knobMin": "-inf",
+     "label": "Scale",
+     "max": "inf",
+     "min": "-inf",
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "-inf",
+       "value": "-inf"
+      },
+      {
+       "knob": 0.25,
+       "text": "-1.00",
+       "value": -1.0
+      },
+      {
+       "knob": 0.5,
+       "text": "0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.75,
+       "text": "1.00",
+       "value": 1.0
+      },
+      {
+       "knob": 1.0,
+       "text": "+inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": "inf",
+     "weightMin": "-inf"
+    },
+    "source.data.smoothing": {
+     "default": 0.75,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Smoothing",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Filter": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "cutoff": {
+       "bias": 1.0,
+       "receives": [],
+       "starredName": null
+      },
+      "lowHigh": {
+       "bias": 0.0,
+       "receives": [],
+       "starredName": null
+      }
+     },
+     "tag": "ModulatorEffect::Filter"
+    }
+   },
+   "parameters": {
+    "source.data.cutoff": {
+     "default": 1.0,
+     "knobMax": 100.0,
+     "knobMin": 0.009999999776482582,
+     "label": "Cutoff",
+     "max": 100.0,
+     "min": 0.009999999776482582,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.009999999776482582
+      },
+      {
+       "knob": 0.25,
+       "text": "6.3 Hz",
+       "value": 6.266871929168701
+      },
+      {
+       "knob": 0.5,
+       "text": "25.0 Hz",
+       "value": 25.017492294311523
+      },
+      {
+       "knob": 0.75,
+       "text": "56.3 Hz",
+       "value": 56.261863708496094
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0 Hz",
+       "value": 100.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 99.98999786376953,
+     "weightMin": -99.98999786376953
+    },
+    "source.data.lowHigh": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Low/High",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Quantize": {
+   "default": {
+    "bypass": false,
+    "source": {
+     "data": {
+      "steps": {
+       "bias": 8.0,
+       "receives": [],
+       "starredName": null
+      }
+     },
+     "tag": "ModulatorEffect::Quantize"
+    }
+   },
+   "parameters": {
+    "source.data.steps": {
+     "default": 8.0,
+     "knobMax": "inf",
+     "knobMin": 1.0,
+     "label": "Steps",
+     "max": "inf",
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "1",
+       "value": 1.0
+      },
+      {
+       "knob": 0.25,
+       "text": "4",
+       "value": 3.8994948863983154
+      },
+      {
+       "knob": 0.5,
+       "text": "8",
+       "value": 8.0
+      },
+      {
+       "knob": 0.75,
+       "text": "18",
+       "value": 17.89949607849121
+      },
+      {
+       "knob": 1.0,
+       "text": "inf",
+       "value": "inf"
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": -183018656.0,
+     "weightMin": 183018656.0
+    }
+   }
+  }
+ },
+ "modulators": {
+  "Envelope": {
+   "category": "Time varying",
+   "default": {
+    "data": {
+     "forceCustomEditorMode": false,
+     "releaseSegmentIndex": 2,
+     "segments": [
+      {
+       "curve": {
+        "bias": 0.5,
+        "receives": [],
+        "starredName": null
+       },
+       "duration": {
+        "bias": 0.0010000000474974513,
+        "receives": [],
+        "starredName": null
+       },
+       "endAmplitude": {
+        "bias": 1.0,
+        "receives": [],
+        "starredName": null
+       }
+      },
+      {
+       "curve": {
+        "bias": 0.15494027733802795,
+        "receives": [],
+        "starredName": null
+       },
+       "duration": {
+        "bias": 0.10000000149011612,
+        "receives": [],
+        "starredName": null
+       },
+       "endAmplitude": {
+        "bias": 0.800000011920929,
+        "receives": [],
+        "starredName": null
+       }
+      },
+      {
+       "curve": {
+        "bias": 0.30952781438827515,
+        "receives": [],
+        "starredName": null
+       },
+       "duration": {
+        "bias": 0.10000000149011612,
+        "receives": [],
+        "starredName": null
+       },
+       "endAmplitude": {
+        "bias": 0.0,
+        "receives": [],
+        "starredName": null
+       }
+      }
+     ],
+     "startAmplitude": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "tag": "Modulator::Envelope"
+   },
+   "parameters": {
+    "data.segments[*].curve": {
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.segments[*].duration": {
+     "knobMax": 64.0,
+     "knobMin": 0.0,
+     "max": 64.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0ms",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "58.4ms",
+       "value": 0.05844815820455551
+      },
+      {
+       "knob": 0.5,
+       "text": "640.0ms",
+       "value": 0.6399999856948853
+      },
+      {
+       "knob": 0.75,
+       "text": "6.43s",
+       "value": 6.42636775970459
+      },
+      {
+       "knob": 1.0,
+       "text": "64.00s",
+       "value": 64.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 64.0,
+     "weightMin": -64.0
+    },
+    "data.segments[*].endAmplitude": {
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.startAmplitude": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   }
+  },
+  "Formula": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "expr": {
+      "text": "0"
+     },
+     "params": {
+      "params": []
+     }
+    },
+    "tag": "Modulator::Formula"
+   },
+   "parameters": {}
+  },
+  "KeyTrack": {
+   "category": "MIDI (voice)",
+   "default": {
+    "data": {
+     "centerKey": 60,
+     "range": 48
+    },
+    "tag": "Modulator::KeyTrack"
+   },
+   "parameters": {}
+  },
+  "LFO": {
+   "category": "Time varying",
+   "default": {
+    "data": {
+     "frequency": {
+      "frequency": {
+       "bias": 5.0,
+       "receives": [],
+       "starredName": null
+      },
+      "sync": false
+     },
+     "phase": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "retrig": false,
+     "shape": {
+      "data": [],
+      "tag": "LFOShape::Sine"
+     },
+     "symmetric": true
+    },
+    "tag": "Modulator::LFO"
+   },
+   "parameters": {
+    "data.frequency.frequency": {
+     "default": 5.0,
+     "knobMax": 99.9997787475586,
+     "knobMin": 0.0,
+     "label": "Freq",
+     "max": 99.9997787475586,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0 Hz",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "0.8 Hz (1.29s)",
+       "value": 0.7772408723831177
+      },
+      {
+       "knob": 0.5,
+       "text": "2.0 Hz",
+       "value": 2.0
+      },
+      {
+       "knob": 0.75,
+       "text": "5.1 Hz",
+       "value": 5.083059310913086
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0 Hz",
+       "value": 99.9997787475586
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 100.0,
+     "weightMin": -99.99999237060547
+    },
+    "data.phase": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Phase",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.frequency.frequency": {
+       "default": 5.0,
+       "knobMax": 8.0,
+       "knobMin": 0.0,
+       "label": "Freq",
+       "max": 8.0,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "2/1",
+         "value": 0.12597215175628662
+        },
+        {
+         "knob": 0.5,
+         "text": "1/4",
+         "value": 1.0015555620193481
+        },
+        {
+         "knob": 0.75,
+         "text": "3.38/b",
+         "value": 3.37636137008667
+        },
+        {
+         "knob": 1.0,
+         "text": "1/32",
+         "value": 8.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 8.0,
+       "weightMin": -8.0
+      }
+     },
+     "when": {
+      "data.frequency.sync": true
+     }
+    }
+   ]
+  },
+  "MSEG": {
+   "category": "Time varying",
+   "default": {
+    "data": {
+     "gridSegments": 8,
+     "loop": true,
+     "phase": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     },
+     "points": [
+      {
+       "amplitude": 1.0,
+       "curve": 0.5,
+       "time": 0.0
+      },
+      {
+       "amplitude": 0.0,
+       "curve": 0.5,
+       "time": 1.0
+      }
+     ],
+     "rate": {
+      "frequency": {
+       "bias": 0.5,
+       "receives": [],
+       "starredName": null
+      },
+      "sync": true
+     },
+     "retrig": true,
+     "snap": false
+    },
+    "tag": "Modulator::MSEG"
+   },
+   "parameters": {
+    "data.phase": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Phase",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    },
+    "data.rate.frequency": {
+     "default": 0.5,
+     "knobMax": 8.0,
+     "knobMin": 0.0,
+     "label": "Rate",
+     "max": 8.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "2/1",
+       "value": 0.12597215175628662
+      },
+      {
+       "knob": 0.5,
+       "text": "1/4",
+       "value": 1.0015555620193481
+      },
+      {
+       "knob": 0.75,
+       "text": "3.38/b",
+       "value": 3.37636137008667
+      },
+      {
+       "knob": 1.0,
+       "text": "1/32",
+       "value": 8.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 8.0,
+     "weightMin": -8.0
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.rate.frequency": {
+       "default": 0.5,
+       "knobMax": 99.9997787475586,
+       "knobMin": 0.0,
+       "label": "Rate",
+       "max": 99.9997787475586,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0.0 Hz",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "0.8 Hz (1.29s)",
+         "value": 0.7772408723831177
+        },
+        {
+         "knob": 0.5,
+         "text": "2.0 Hz",
+         "value": 2.0
+        },
+        {
+         "knob": 0.75,
+         "text": "5.1 Hz",
+         "value": 5.083059310913086
+        },
+        {
+         "knob": 1.0,
+         "text": "100.0 Hz",
+         "value": 99.9997787475586
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 100.0,
+       "weightMin": -99.99999237060547
+      }
+     },
+     "when": {
+      "data.rate.sync": false
+     }
+    },
+    {
+     "parameters": {
+      "data.phase": {
+       "default": 0.0,
+       "knobMax": 1.0,
+       "knobMin": 0.0,
+       "label": "Phase",
+       "max": 1.0,
+       "min": 0.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "0/8",
+         "value": 0.0
+        },
+        {
+         "knob": 0.25,
+         "text": "2/8",
+         "value": 0.25
+        },
+        {
+         "knob": 0.5,
+         "text": "4/8",
+         "value": 0.5
+        },
+        {
+         "knob": 0.75,
+         "text": "6/8",
+         "value": 0.75
+        },
+        {
+         "knob": 1.0,
+         "text": "8/8",
+         "value": 1.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 1.0,
+       "weightMin": -1.0
+      }
+     },
+     "when": {
+      "data.snap": true
+     }
+    }
+   ]
+  },
+  "Macro": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "symmetric": false,
+     "value": {
+      "bias": 0.0,
+      "receives": [],
+      "starredName": null
+     }
+    },
+    "tag": "Modulator::Macro"
+   },
+   "parameters": {
+    "data.value": {
+     "default": 0.0,
+     "knobMax": 1.0,
+     "knobMin": 0.0,
+     "label": "Value",
+     "max": 1.0,
+     "min": 0.0,
+     "samples": [
+      {
+       "knob": 0.0,
+       "text": "0.0%",
+       "value": 0.0
+      },
+      {
+       "knob": 0.25,
+       "text": "25.0%",
+       "value": 0.25
+      },
+      {
+       "knob": 0.5,
+       "text": "50.0%",
+       "value": 0.5
+      },
+      {
+       "knob": 0.75,
+       "text": "75.0%",
+       "value": 0.75
+      },
+      {
+       "knob": 1.0,
+       "text": "100.0%",
+       "value": 1.0
+      }
+     ],
+     "weightDefault": 0.0,
+     "weightMax": 1.0,
+     "weightMin": -1.0
+    }
+   },
+   "variants": [
+    {
+     "parameters": {
+      "data.value": {
+       "default": 0.0,
+       "knobMax": 1.0,
+       "knobMin": -1.0,
+       "label": "Value",
+       "max": 1.0,
+       "min": -1.0,
+       "samples": [
+        {
+         "knob": 0.0,
+         "text": "-100.0%",
+         "value": -1.0
+        },
+        {
+         "knob": 0.25,
+         "text": "-50.0%",
+         "value": -0.5
+        },
+        {
+         "knob": 0.5,
+         "text": "0.0%",
+         "value": 0.0
+        },
+        {
+         "knob": 0.75,
+         "text": "50.0%",
+         "value": 0.5
+        },
+        {
+         "knob": 1.0,
+         "text": "100.0%",
+         "value": 1.0
+        }
+       ],
+       "weightDefault": 0.0,
+       "weightMax": 2.0,
+       "weightMin": -2.0
+      }
+     },
+     "when": {
+      "data.symmetric": true
+     }
+    }
+   ]
+  },
+  "Noise": {
+   "category": "Time varying",
+   "default": {
+    "data": {
+     "symmetric": true
+    },
+    "tag": "Modulator::Noise"
+   },
+   "parameters": {}
+  },
+  "Route": {
+   "category": "Utility",
+   "default": {
+    "data": {
+     "source": {
+      "data": {},
+      "tag": "ParameterSource::Velocity"
+     }
+    },
+    "tag": "Modulator::Route"
+   },
+   "parameters": {}
+  }
+ },
+ "patch": {
+  "data.synth.layers[*].level": {
+   "default": 1.0,
+   "knobMax": 2.0,
+   "knobMin": 0.0,
+   "max": 2.0,
+   "min": 0.0,
+   "samples": [
+    {
+     "knob": 0.0,
+     "text": "0.0%",
+     "value": 0.0
+    },
+    {
+     "knob": 0.25,
+     "text": "50.0%",
+     "value": 0.5
+    },
+    {
+     "knob": 0.5,
+     "text": "100.0%",
+     "value": 1.0
+    },
+    {
+     "knob": 0.75,
+     "text": "150.0%",
+     "value": 1.5
+    },
+    {
+     "knob": 1.0,
+     "text": "200.0%",
+     "value": 2.0
+    }
+   ],
+   "weightDefault": 0.0,
+   "weightMax": 2.0,
+   "weightMin": -2.0
+  },
+  "data.synth.layers[*].pan": {
+   "default": 0.0,
+   "knobMax": 1.0,
+   "knobMin": -1.0,
+   "max": 1.0,
+   "min": -1.0,
+   "samples": [
+    {
+     "knob": 0.0,
+     "text": "-100.0%",
+     "value": -1.0
+    },
+    {
+     "knob": 0.25,
+     "text": "-50.0%",
+     "value": -0.5
+    },
+    {
+     "knob": 0.5,
+     "text": "0.0%",
+     "value": 0.0
+    },
+    {
+     "knob": 0.75,
+     "text": "50.0%",
+     "value": 0.5
+    },
+    {
+     "knob": 1.0,
+     "text": "100.0%",
+     "value": 1.0
+    }
+   ],
+   "weightDefault": 0.0,
+   "weightMax": 2.0,
+   "weightMin": -2.0
+  },
+  "data.synth.layers[*].pitch.pitch": {
+   "default": 0.0,
+   "knobMax": 36.0,
+   "knobMin": -36.0,
+   "max": 36.0,
+   "min": -36.0,
+   "samples": [
+    {
+     "knob": 0.0,
+     "text": "-36s",
+     "value": -36.0
+    },
+    {
+     "knob": 0.25,
+     "text": "-3s 60c",
+     "value": -3.6000022888183594
+    },
+    {
+     "knob": 0.5,
+     "text": "0s",
+     "value": 0.0
+    },
+    {
+     "knob": 0.75,
+     "text": "+3s 60c",
+     "value": 3.6000022888183594
+    },
+    {
+     "knob": 1.0,
+     "text": "+36s",
+     "value": 36.0
+    }
+   ],
+   "weightDefault": 0.0,
+   "weightMax": 72.0,
+   "weightMin": -72.0
+  }
+ },
+ "schemaVersion": 166
+}

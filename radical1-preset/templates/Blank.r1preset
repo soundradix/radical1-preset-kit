@@ -1,0 +1,50 @@
+{
+  "data": {
+    "applyLimiter": false,
+    "controlsVisible": true,
+    "effects": {
+      "bypass": false,
+      "effects": []
+    },
+    "fxCollapsed": false,
+    "fxVisible": false,
+    "gain": 1.0,
+    "midiFXCollapsed": false,
+    "midiFXVisible": false,
+    "midiFx": {
+      "chain": [
+        {
+          "data": {
+            "bypass": false,
+            "sostenutoCc": 66,
+            "sustainCc": 64
+          },
+          "type": "Pedals"
+        }
+      ]
+    },
+    "pitchBendRange": 2,
+    "polyphony": 32,
+    "spectralVisible": true,
+    "synth": {
+      "id": "c8f2f72878e04875bc0b1230eddc94d6:",
+      "layers": [],
+      "modulators": {
+        "modulators": []
+      },
+      "soloedSubBlock": {
+        "data": null,
+        "tag": "null"
+      }
+    }
+  },
+  "type": "Radical1Patch",
+  "version": 166,
+  "~metadata": {
+    "name": "Blank",
+    "author": "",
+    "comment": "",
+    "type": "Synth Misc",
+    "tags": "Solo Compatible"
+  }
+}

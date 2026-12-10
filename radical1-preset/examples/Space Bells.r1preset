@@ -1,0 +1,654 @@
+{
+  "data": {
+    "applyLimiter": false,
+    "controlsVisible": true,
+    "effects": {
+      "bypass": false,
+      "effects": [
+        {
+          "data": {
+            "bypass": false,
+            "delayTime": {
+              "frequency": {
+                "bias": 0.354736328125,
+                "receives": [],
+                "starredName": null
+              },
+              "sync": false
+            },
+            "feedback": {
+              "bias": 0.6706738471984863,
+              "receives": [],
+              "starredName": null
+            },
+            "mix": {
+              "bias": 0.24980060756206512,
+              "receives": [],
+              "starredName": null
+            },
+            "pingPong": true,
+            "reverse": false
+          },
+          "type": "Delay"
+        },
+        {
+          "data": {
+            "Decay": {
+              "bias": 2.100663900375366,
+              "receives": [],
+              "starredName": null
+            },
+            "Density": 4.0,
+            "Diffusion": 5.0,
+            "High Cut": {
+              "bias": 2040.0,
+              "receives": [],
+              "starredName": null
+            },
+            "Low Cut": {
+              "bias": 339.0,
+              "receives": [],
+              "starredName": null
+            },
+            "Mix": {
+              "bias": 0.3501244783401489,
+              "receives": [],
+              "starredName": null
+            },
+            "Mod Amount": {
+              "bias": 0.2720000147819519,
+              "receives": [],
+              "starredName": null
+            },
+            "Mod Rate": {
+              "bias": 0.2290000021457672,
+              "receives": [],
+              "starredName": null
+            },
+            "Pre-delay": 0.2592524588108063,
+            "bypass": false
+          },
+          "type": "Reverb"
+        }
+      ]
+    },
+    "fxCollapsed": false,
+    "fxVisible": true,
+    "gain": 1.0,
+    "midiFXCollapsed": true,
+    "midiFXVisible": true,
+    "midiFx": {
+      "chain": [
+        {
+          "data": {
+            "bypass": false,
+            "sostenutoCc": 66,
+            "sustainCc": 64
+          },
+          "type": "Pedals"
+        }
+      ]
+    },
+    "pitchBendRange": 2,
+    "polyphony": 16,
+    "spectralVisible": true,
+    "synth": {
+      "id": "5ed5e515282e40fe879539460c025a54:",
+      "layers": [
+        {
+          "collapsed": false,
+          "color": [
+            1.0,
+            0.6313725709915161,
+            0.18039216101169586,
+            1.0
+          ],
+          "effectBlocks": [
+            {
+              "block": {
+                "data": {
+                  "parameters": {
+                    "params": [
+                      [
+                        "Amount",
+                        {
+                          "bias": -12.0,
+                          "receives": [
+                            {
+                              "source": {
+                                "data": {
+                                  "name": "9cb35b8c158b4e42a904d296a1c1bd62:Envelope"
+                                },
+                                "tag": "ParameterSource::Custom"
+                              },
+                              "weight": {
+                                "bias": 24.0,
+                                "receives": [],
+                                "starredName": null
+                              }
+                            }
+                          ],
+                          "starredName": null
+                        }
+                      ]
+                    ]
+                  }
+                },
+                "type": "StretchTune"
+              },
+              "bypassed": false,
+              "id": "e4503ae31d2e41a58e1da95607d38929:StretchTune",
+              "inputBindings": []
+            },
+            {
+              "block": {
+                "data": {
+                  "parameters": {
+                    "params": [
+                      [
+                        "Bandwidth",
+                        {
+                          "bias": 0.5879030823707581,
+                          "receives": [],
+                          "starredName": null
+                        }
+                      ]
+                    ]
+                  }
+                },
+                "type": "Noisify"
+              },
+              "bypassed": false,
+              "id": "73036625656e43979530b29f4ec6d5a7:Noisify",
+              "inputBindings": []
+            }
+          ],
+          "envelope": {
+            "data": {
+              "name": "e6fc06225e5a492a9177bf041202c688:Main Envelope"
+            },
+            "tag": "ParameterSource::Custom"
+          },
+          "generatorBlock": {
+            "block": {
+              "data": {
+                "balance": {
+                  "bias": -1.0,
+                  "receives": [
+                    {
+                      "source": {
+                        "data": {
+                          "name": "2796201b06c443eeb4ad8538d08bf640:LFO"
+                        },
+                        "tag": "ParameterSource::Custom"
+                      },
+                      "weight": {
+                        "bias": 0.9997034072875977,
+                        "receives": [],
+                        "starredName": null
+                      }
+                    }
+                  ],
+                  "starredName": null
+                },
+                "brightness": {
+                  "bias": 0.022410329431295395,
+                  "receives": [
+                    {
+                      "source": {
+                        "data": {},
+                        "tag": "ParameterSource::Velocity"
+                      },
+                      "weight": {
+                        "bias": 0.34441304206848145,
+                        "receives": [],
+                        "starredName": null
+                      }
+                    }
+                  ],
+                  "starredName": null
+                },
+                "fullSpectrum": false,
+                "sharpness": {
+                  "bias": 0.0,
+                  "receives": [
+                    {
+                      "source": {
+                        "data": {
+                          "name": "e13a063190254b45ab5973127d237c4b:LFO 2"
+                        },
+                        "tag": "ParameterSource::Custom"
+                      },
+                      "weight": {
+                        "bias": 1.0,
+                        "receives": [],
+                        "starredName": null
+                      }
+                    }
+                  ],
+                  "starredName": null
+                }
+              },
+              "type": "BasicOscillator"
+            },
+            "bypassed": false,
+            "id": "6469092a3ed24e55a8cebaaa839d26cb:BasicOscillator",
+            "inputBindings": []
+          },
+          "id": "a1b64a8e48c94061bbf3225f0704e8f8:Layer 1",
+          "level": {
+            "bias": 1.0,
+            "receives": [
+              {
+                "source": {
+                  "data": {},
+                  "tag": "ParameterSource::Velocity"
+                },
+                "weight": {
+                  "bias": 1.0,
+                  "receives": [],
+                  "starredName": null
+                }
+              }
+            ],
+            "starredName": null
+          },
+          "muted": false,
+          "pan": {
+            "bias": 0.0,
+            "receives": [],
+            "starredName": null
+          },
+          "pitch": {
+            "keyTrack": true,
+            "pitch": {
+              "bias": 0.0,
+              "receives": [
+                {
+                  "source": {
+                    "data": {
+                      "name": "b3fde1eabbcd48b8a538e645ab3da92a:LFO 3"
+                    },
+                    "tag": "ParameterSource::Custom"
+                  },
+                  "weight": {
+                    "bias": 0.19901561737060547,
+                    "receives": [],
+                    "starredName": null
+                  }
+                }
+              ],
+              "starredName": null
+            }
+          },
+          "volume": 0.12559431791305542
+        }
+      ],
+      "modulators": {
+        "modulators": [
+          {
+            "collapsed": false,
+            "color": [
+              0.7490196228027344,
+              0.3764705955982208,
+              0.3764705955982208,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "e6fc06225e5a492a9177bf041202c688:Main Envelope",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "forceCustomEditorMode": false,
+                "releaseSegmentIndex": 2,
+                "segments": [
+                  {
+                    "curve": {
+                      "bias": 0.5,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 0.0020000000949949026,
+                      "receives": [
+                        {
+                          "source": {
+                            "data": {},
+                            "tag": "ParameterSource::Velocity"
+                          },
+                          "weight": {
+                            "bias": -0.0020000000949949026,
+                            "receives": [],
+                            "starredName": null
+                          }
+                        }
+                      ],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 1.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  },
+                  {
+                    "curve": {
+                      "bias": 0.15494027733802795,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 0.0,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 1.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  },
+                  {
+                    "curve": {
+                      "bias": 0.30952781438827515,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 1.2009257078170776,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 0.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  }
+                ],
+                "startAmplitude": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                }
+              },
+              "tag": "Modulator::Envelope"
+            }
+          },
+          {
+            "collapsed": true,
+            "color": [
+              0.3764705955982208,
+              0.7490196228027344,
+              0.7490196228027344,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "2796201b06c443eeb4ad8538d08bf640:LFO",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "frequency": {
+                  "frequency": {
+                    "bias": 1.0422552824020386,
+                    "receives": [],
+                    "starredName": null
+                  },
+                  "sync": false
+                },
+                "phase": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                },
+                "retrig": false,
+                "shape": {
+                  "data": [],
+                  "tag": "LFOShape::Sine"
+                },
+                "symmetric": false
+              },
+              "tag": "Modulator::LFO"
+            }
+          },
+          {
+            "collapsed": true,
+            "color": [
+              0.5607843399047852,
+              0.7490196228027344,
+              0.3764705955982208,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "e13a063190254b45ab5973127d237c4b:LFO 2",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "frequency": {
+                  "frequency": {
+                    "bias": 0.4584100544452667,
+                    "receives": [],
+                    "starredName": null
+                  },
+                  "sync": false
+                },
+                "phase": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                },
+                "retrig": false,
+                "shape": {
+                  "data": [],
+                  "tag": "LFOShape::Sine"
+                },
+                "symmetric": false
+              },
+              "tag": "Modulator::LFO"
+            }
+          },
+          {
+            "collapsed": true,
+            "color": [
+              0.5607843399047852,
+              0.3764705955982208,
+              0.7490196228027344,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "9cb35b8c158b4e42a904d296a1c1bd62:Envelope",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "forceCustomEditorMode": true,
+                "releaseSegmentIndex": -1,
+                "segments": [
+                  {
+                    "curve": {
+                      "bias": 0.22813278436660767,
+                      "receives": [
+                        {
+                          "source": {
+                            "data": {},
+                            "tag": "ParameterSource::Velocity"
+                          },
+                          "weight": {
+                            "bias": 0.4627339839935303,
+                            "receives": [],
+                            "starredName": null
+                          }
+                        }
+                      ],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 0.0,
+                      "receives": [
+                        {
+                          "source": {
+                            "data": {},
+                            "tag": "ParameterSource::Velocity"
+                          },
+                          "weight": {
+                            "bias": 64.0,
+                            "receives": [],
+                            "starredName": null
+                          }
+                        }
+                      ],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 0.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  }
+                ],
+                "startAmplitude": {
+                  "bias": 1.0,
+                  "receives": [],
+                  "starredName": null
+                }
+              },
+              "tag": "Modulator::Envelope"
+            }
+          },
+          {
+            "collapsed": true,
+            "color": [
+              0.7490196228027344,
+              0.658823549747467,
+              0.3764705955982208,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "b3fde1eabbcd48b8a538e645ab3da92a:LFO 3",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "frequency": {
+                  "frequency": {
+                    "bias": 0.15675657987594604,
+                    "receives": [
+                      {
+                        "source": {
+                          "data": {
+                            "name": "390d12716783489080867177c2af1723:Envelope 2"
+                          },
+                          "tag": "ParameterSource::Custom"
+                        },
+                        "weight": {
+                          "bias": 10.039070129394531,
+                          "receives": [],
+                          "starredName": null
+                        }
+                      }
+                    ],
+                    "starredName": null
+                  },
+                  "sync": false
+                },
+                "phase": {
+                  "bias": 0.0,
+                  "receives": [],
+                  "starredName": null
+                },
+                "retrig": false,
+                "shape": {
+                  "data": [],
+                  "tag": "LFOShape::Triangle"
+                },
+                "symmetric": true
+              },
+              "tag": "Modulator::LFO"
+            }
+          },
+          {
+            "collapsed": true,
+            "color": [
+              0.7490196228027344,
+              0.3764705955982208,
+              0.658823549747467,
+              1.0
+            ],
+            "disabled": false,
+            "globalMode": {
+              "data": [],
+              "tag": "Aggregation::Max"
+            },
+            "id": "390d12716783489080867177c2af1723:Envelope 2",
+            "modulatorEffects": [],
+            "source": {
+              "data": {
+                "forceCustomEditorMode": true,
+                "releaseSegmentIndex": -1,
+                "segments": [
+                  {
+                    "curve": {
+                      "bias": 0.08868442475795746,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "duration": {
+                      "bias": 23.45985221862793,
+                      "receives": [],
+                      "starredName": null
+                    },
+                    "endAmplitude": {
+                      "bias": 0.0,
+                      "receives": [],
+                      "starredName": null
+                    }
+                  }
+                ],
+                "startAmplitude": {
+                  "bias": 1.0,
+                  "receives": [],
+                  "starredName": null
+                }
+              },
+              "tag": "Modulator::Envelope"
+            }
+          }
+        ]
+      },
+      "soloedSubBlock": {
+        "data": null,
+        "tag": "null"
+      }
+    }
+  },
+  "type": "Radical1Patch",
+  "version": 166,
+  "~metadata": {
+    "author": "Nir Averbuch",
+    "character": "Digital",
+    "comment": "Bells with a nice tail",
+    "name": "Space Bells",
+    "subtype": "Bell",
+    "tags": "Digital,Solo Compatible",
+    "type": "Percussion",
+    "uri": "Factory/Space Bells.r1preset"
+  }
+}
